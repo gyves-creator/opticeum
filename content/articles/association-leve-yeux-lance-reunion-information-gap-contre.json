@@ -1,0 +1,33 @@
+{
+  "slug": "association-leve-yeux-lance-reunion-information-gap-contre",
+  "titre": "L'association Lève les yeux lance une réunion d'information à Gap contre la surexposition aux écrans",
+  "chapeau": "Une dizaine de habitants de Gap s'est réunie en novembre avec les bénévoles de l'association Lève les yeux. L’objectif était de sensibiliser le public aux risques liés à l’usage intensif des écrans chez les enfants et d’envisager la création d’une antenne locale dans les Hautes‑Alpes.",
+  "corps": "## Première réunion d'information à Gap\nDans le cadre du Café des familles, une petite assemblée de dix participants a assisté à la première rencontre organisée par l'association Lève les yeux. L'événement, tenu en soirée de novembre 2026, a permis aux bénévoles de présenter les enjeux de la surexposition aux écrans et d’échanger avec les familles présentes.\n\n## Objectifs de l'initiative locale\nL'association a indiqué que cette réunion visait à sensibiliser les parents et les éducateurs aux effets potentiels d’un usage prolongé d’écrans (smartphone, tablette, ordinateur) à proximité des yeux. La fatigue oculaire et le risque accru de myopie chez les enfants sont parmi les problématiques régulièrement évoquées par les spécialistes. Au-delà de l'information, les organisateurs souhaitent installer une antenne de Lève les yeux dans les Hautes‑Alpes afin de proposer régulièrement des ateliers, des conférences et des ressources pédagogiques.\n\n## Pourquoi la prévention est importante\nLa surexposition aux écrans désigne un temps d’exposition élevé, souvent supérieur à deux heures par jour, sans pauses visuelles. Les recommandations officielles (HAS, ministère de la Santé) préconisent de limiter ce temps et d’encourager des activités en extérieur pour réduire la progression de la myopie. En créant un point de contact local, l'association espère aider les familles à mettre en place ces bonnes pratiques.\n\n## Prochaines étapes\nLes bénévoles ont appelé les participants à rejoindre le projet d’antenne locale et à relayer l’information auprès de leurs réseaux. Un suivi des actions de sensibilisation sera organisé dans les semaines à venir, avec la perspective d’élargir le dispositif à d’autres communes des Hautes‑Alpes.",
+  "mots_cles": [
+    "écrans",
+    "myopie",
+    "enfants",
+    "association",
+    "Hautes‑Alpes"
+  ],
+  "rubrique": "vue-enfants",
+  "publie_le": "2026-12-22T10:29:21+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Child_loading_glasses_into_a_dishwasher_in_a_kitchen.jpg/1280px-Child_loading_glasses_into_a_dishwasher_in_a_kitchen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Shixart1985",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Child_loading_glasses_into_a_dishwasher_in_a_kitchen.jpg",
+    "legende": "A child stands at a dishwasher in a kitchen putting glasses into the lower rack. The kitchen has a clean design with sunlight coming in through the window.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Child loading glasses into a dishwasher in a kitchen.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Dauphiné Libéré",
+      "titre": "Hautes-Alpes À Gap, l’association “Lève les yeux” mobilise citoyens et familles contre la surexposition aux écrans",
+      "url": "https://www.ledauphine.com/science-et-technologie/2026/12/21/a-gap-l-association-leve-les-yeux-mobilise-citoyens-et-familles-contre-la-surexposition-aux-ecrans"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
