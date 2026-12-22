@@ -1,0 +1,33 @@
+{
+  "slug": "eyewatch-premier-implant-reglable-contre-glaucome-france",
+  "titre": "EyeWatch : premier implant réglable contre le glaucome en France",
+  "chapeau": "Le chirurgien ophtalmologiste Benjamin Mathieu a réalisé la première implantation du dispositif eyeWatch dans le Gard. Ce nouveau système, développé par le laboratoire suisse Rhéon médical, propose une régulation magnétique de la pression intraoculaire.",
+  "corps": "## Une première française pour un dispositif déjà utilisé à l'étranger\nLe Dr Benjamin Mathieu, ophtalmologiste de 38 ans exerçant à la clinique Bonnefon d’Alès et à Nîmes, a introduit en mars 2026 le dispositif eyeWatch pour le traitement du glaucome. Il s’agit d’un petit implant de 6 mm × 6 mm qui fonctionne comme une valve réglable grâce à un stylet magnétique, permettant d’ajuster l’écoulement du liquide aqueux et donc la pression à l’intérieur de l’œil. Selon le chirurgien, ce mécanisme ressemble à un robinet que l’on peut ouvrir ou fermer selon les besoins du patient.\n\n## Un outil destiné aux formes avancées de la maladie\nLe glaucome, maladie dégénérative de l’œil qui réduit progressivement le champ visuel, représente la première cause de cécité dans les pays développés. Les traitements classiques comprennent les collyres, le laser ou diverses techniques chirurgicales. L’eyeWatch, déjà employé depuis environ huit ans en Espagne, en Allemagne et aux Pays‑Bas, offre une alternative pour les patients dont les yeux sont très fragilisés, où les chirurgies traditionnelles présentent un risque plus élevé. Dans le Gard, une dizaine de patients ont déjà bénéficié de cet implant.\n\n## Coût, remboursement et organisation de l’intervention\nLe prix de l’eyeWatch s’élève à 1 200 €, identique à celui d’un implant standard. La Sécurité sociale en prend en charge 50 %, le reste étant financé par la clinique Bonnefon. L’intervention dure entre 45 minutes et une heure, légèrement plus longtemps que les chirurgies classiques (30 à 45 minutes), mais le suivi post‑opératoire est simplifié grâce aux réglages précis de la pression. Le chirurgien souligne que ce dispositif permet d’intervenir sur des cas graves avec un contrôle plus fin de la tension oculaire.\n\nPour les patients souffrant de glaucome avancé ou présentant des risques opératoires, il est recommandé de consulter un ophtalmologiste afin d’évaluer l’éventualité d’une implantation eyeWatch.",
+  "mots_cles": [
+    "glaucome",
+    "eyeWatch",
+    "implant réglable",
+    "pression intraoculaire",
+    "chirurgie ophtalmologique"
+  ],
+  "rubrique": "maladies-yeux",
+  "publie_le": "2026-12-22T11:56:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Ophthalmology_lamp.jpg/1280px-Ophthalmology_lamp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Fatimah Bello",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Ophthalmology_lamp.jpg",
+    "legende": "Slit lamp",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Ophthalmology lamp.jpg"
+  },
+  "sources": [
+    {
+      "media": "elsan",
+      "titre": "Une opération unique en France pour soigner le glaucome à la clinique Bonnefon",
+      "url": "https://www.elsan.care/fr/nos-actualites/une-operation-unique-en-france-pour-soigner-le-glaucome-la-clinique-bonnefon"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
