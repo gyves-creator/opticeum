@@ -1,0 +1,245 @@
+# ─────────────────────────────────────────────────────────────
+#  opticeum.com — configuration (c'est le seul fichier à modifier)
+#  Site d'actualité de la santé de la vue et de l'audition, pour le grand public (et lu aussi par les professionnels).
+#  Partage des sujets : Opticeum = santé (maladies, recherche, prévention, soins) ; Optiquali = commerce, lunettes, profession.
+# ─────────────────────────────────────────────────────────────
+
+site:
+  nom: "Opticeum"            # nom affiché partout (pages fixes comprises, via {{nom}})
+  slogan: "La santé de vos yeux et de vos oreilles, expliquée simplement"
+  titre_accueil: "Opticeum : l'actualité de la santé de la vue et de l'audition"
+  description_accueil: "Myopie, DMLA, glaucome, cataracte, perte d'audition, acouphènes, nouveaux traitements, prévention et remboursements : l'actualité de la santé des yeux et de l'audition, expliquée simplement, chaque jour."
+  domaine: "opticeum.com"     # À CONFIRMER : avec ou sans www
+  langue: "fr"
+  fuseau: "Europe/Paris"
+  sujet: "la santé de la vue et de l'audition"   # utilisé dans les textes du pied de page et des pages
+  mention_ia: "Article rédigé par intelligence artificielle à partir des sources citées ci-dessus, selon les règles fixées par la rédaction d'Opticeum dans sa charte éditoriale. Il ne remplace pas l'avis d'un médecin ou d'un professionnel de santé."
+  afficher_sources: true
+  adsense_client: "ca-pub-2944434087067586"
+  adsense_emplacements:
+    article_haut: ""
+    article_bas: ""
+  ga4: ""                        # À COMPLÉTER : identifiant Google Analytics (G-XXXXXXXXXX)
+  contact: "contact@opticeum.com"
+  directeur_publication: "Françis Gaubert"
+  url_mentions: "/mentions-legales"
+  url_confidentialite: "/politique-de-confidentialite"
+  responsables:
+    - nom: "Henri Gilbert"
+      lien: "https://www.linkedin.com/in/henri-gilbert-a4a1b2298/"
+    - nom: "Louis Martin"
+      lien: "https://www.linkedin.com/in/louis-martin-738121260/"
+
+publication:
+  articles_par_jour: 4    # démarrage prudent (la limite gratuite de Groq est partagée avec 5 autres sites)
+  max_par_passage: 4      # rattrapage : si le robot est lancé moins souvent que prévu, il rattrape son retard
+  heure_debut: 7
+  heure_fin: 21
+  creneaux:
+    7: 1
+    11: 1
+    14: 1
+    18: 1
+  fenetre_heures: 48
+  mots_min: 280
+  matiere_min: 400
+  medias_exclus: ["note", "note.com", "medium", "medium.com", "reddit", "reddit.com", "quora", "substack", "substack.com", "blogspot", "wordpress.com", "tumblr", "over-blog", "hautetfort", "jeuxvideo.com", "linkedin.com", "facebook.com", "x.com", "twitter.com", "youtube.com", "dealabs", "ma-reduc", "igraal", "poulpeo", "macrumors forums", "forum", "forums", "xda-developers.com", "commentcamarche.net", "lesbonsplans", "bons-plans", "bonplan", "radins.com", "promo", "cdiscount.com", "amazon.fr", "amazon.com", "doctissimo", "doctissimo.fr", "santemagazine forum", "aufeminin", "journaldesfemmes forum", "passeportsante forum", "topsante forum", "naturopathe", "alternativesante", "nexus", "lelibrepenseur", "francesoir"]
+  # Exclus de toutes les rubriques : promos et bons plans, bourse, sport, people et vie privée, faits divers sans lien,
+  # médecines non prouvées présentées comme des traitements
+  exclure_partout: 'bon(s)? plan|code(s)? promo|\bpromo(s|tion)?\b|soldes|black friday|vente(s)? flash|\bdeal\b|\bbourse\b|cac ?40|wall street|cours de l.action|dividende|\bcrypto|bitcoin|football|ligue 1|ligue des champions|rugby|tennis|jeux olympiques|formule 1|cyclisme|\bpeople\b|téléréalité|horoscope|astrolog|homéopath|naturopath|remède (de grand.mère|naturel|miracle)|guérir (sa|la) (myopie|vue) naturellement|sans lunettes en \d+ jours|exercices? (pour|qui) (guérir|supprimer)|meurtre|homicide|féminicide|braquage|garde à vue|œil (au beurre noir|de moscou)|coup d.œil|à vue d.œil|en vue de|point de vue|vue (sur la mer|imprenable|panoramique)|perdu de vue|audition (du|de la|devant|au|à l.assemblée) |auditionné|commission d.enquête|casting|the voice|star academy|nouvelle star|audition à l.aveugle'
+
+newsletter:                      # désactivée pour le moment (formulaire vide = masqué, workflow sans horaire)
+  nom: "La semaine santé vue et audition"
+  liste_brevo: 0
+  formulaire: ""
+  expediteur_nom: "Opticeum"
+  expediteur_email: "contact@opticeum.com"
+  nb_articles: 8
+
+breves:
+  par_passage: 1
+  max_par_passage: 3      # rattrapage des brèves en retard (jamais plus de 3 par passage, ni plus de max_par_jour)
+  max_par_jour: 15        # démarrage prudent
+  heure_debut: 6
+  heure_fin: 21
+  fenetre_heures: 12
+
+ia:
+  fournisseurs:   # essayés dans l'ordre. Chez Groq, la limite gratuite est propre à chaque modèle :
+                  # 3 modèles = 3 fois plus de capacité gratuite avec la même clé. Gemini n'est plus gratuit (gardé en dernier).
+    - nom: groq
+      url: "https://api.groq.com/openai/v1/chat/completions"
+      cle_env: GROQ_API_KEY
+      modele: "openai/gpt-oss-120b"
+    - nom: groq-qwen
+      url: "https://api.groq.com/openai/v1/chat/completions"
+      cle_env: GROQ_API_KEY
+      modele: "qwen/qwen3.8-27b"
+    - nom: groq-20b
+      url: "https://api.groq.com/openai/v1/chat/completions"
+      cle_env: GROQ_API_KEY
+      modele: "openai/gpt-oss-20b"
+    - nom: gemini
+      natif: true
+      cle_env: GEMINI_API_KEY
+      modele: "gemini-3.8-flash"
+      delai: 90
+
+
+_consignes_sante: &consignes_sante |
+  Sujet de santé. Règles impératives :
+  - Distingue recommandation officielle (HAS, ministère, sociétés savantes), étude scientifique (précise si elle porte sur des animaux,
+    sur peu de patients ou si elle n'est pas encore publiée ou validée) et avis d'un expert.
+  - Un traitement en essai n'est pas disponible : dis à quelle étape il en est seulement si les textes le disent.
+  - Aucun conseil médical personnel ; oriente vers le bon professionnel (ophtalmologiste, orthoptiste, ORL, audioprothésiste, médecin traitant).
+  - Chiffres (nombre de malades, risques, pourcentages) : seulement ceux des textes, avec leur source et leur période.
+
+rubriques:
+  - nom: Vue des enfants
+    slug: vue-enfants
+    menu: "Enfants"
+    quota: 1
+    priorite: 5
+    intro: "Myopie, écrans, dépistage, strabisme, lunettes à l'école : tout ce qui touche à la vue des enfants et des adolescents."
+    photos_defaut: ["Child with glasses", "Children eyeglasses", "Child eye examination", "Kid reading book", "Children glasses"]
+    filtre: 'enfant|bébé|nourrisson|ado(lescent)?s?\b|élève|école|scolaire|rentrée|jeune(s)?\b|myopie|strabisme|amblyopie|œil paresseux|dépistage visuel|orthoptist|écran(s)?'
+    exclure: 'élection|sondage|garde à vue|cinéma|vue d.ensemble'
+    consignes: *consignes_sante
+    flux:
+      - "https://www.bing.com/news/search?q=myopie%20enfants&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=vue%20des%20enfants&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=%C3%A9crans%20enfants%20yeux&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=d%C3%A9pistage%20visuel%20enfants&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=strabisme%20enfant&format=rss&setlang=fr-FR&cc=FR"
+
+  - nom: Maladies des yeux
+    slug: maladies-yeux
+    menu: "Maladies des yeux"
+    quota: 1
+    priorite: 6
+    intro: "DMLA, glaucome, cataracte, sécheresse oculaire, kératocône, rétinopathie diabétique : comprendre les maladies des yeux, leur dépistage et leurs traitements."
+    photos_defaut: ["Ophthalmology", "Slit lamp", "Eye examination", "Human eye", "Ophthalmologist", "Retina"]
+    filtre: '\bdmla\b|dégénérescence maculaire|glaucome|cataracte|sécheresse oculaire|œil sec|yeux secs|kératocône|rétinopathie|rétine|décollement|uvéite|conjonctivite|cornée|cécité|malvoyan|aveugle|basse vision|ophtalm|\byeux\b|\bœil\b|\boeil\b|presbytie|hypermétropie|astigmatisme|myopie'
+    exclure: 'élection|sondage|garde à vue|cinéma|œil (du|de la) (cyclone|tigre)|clin d.œil|coup d.œil|à l.œil nu|mauvais œil|œil de lynx'
+    consignes: *consignes_sante
+    flux:
+      - "https://www.bing.com/news/search?q=DMLA&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=glaucome&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=cataracte&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=s%C3%A9cheresse%20oculaire&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=ophtalmologie&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=maladie%20des%20yeux&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=r%C3%A9tinopathie%20diab%C3%A9tique&format=rss&setlang=fr-FR&cc=FR"
+
+  - nom: Audition
+    slug: audition
+    menu: "Audition"
+    quota: 1
+    priorite: 5
+    intro: "Perte d'audition, surdité, dépistage, appareils auditifs et implants côté santé, remboursements : l'actualité de l'audition."
+    photos_defaut: ["Hearing aid", "Audiometry", "Hearing test", "Audiologist", "Cochlear implant", "Human ear"]
+    filtre: '\baudition\b|auditif|auditive|surdité|\bsourd|malentend|presbyacousie|audioprothés|implant cochléaire|\borl\b|oreille|tympan|otite|dépistage auditif|audiogramme'
+    exclure: 'audition (du|de la|devant|au|à l.assemblée) |auditionné|commission d.enquête|casting|garde à vue|the voice|tribunal|procès|juge'
+    consignes: *consignes_sante
+    flux:
+      - "https://www.bing.com/news/search?q=perte%20d%27audition&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=surdit%C3%A9&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=appareils%20auditifs%20sant%C3%A9&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=audioproth%C3%A9siste&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=implant%20cochl%C3%A9aire&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=d%C3%A9pistage%20auditif&format=rss&setlang=fr-FR&cc=FR"
+
+  - nom: Acouphènes et bruit
+    slug: acouphenes-bruit
+    menu: "Acouphènes"
+    quota: 1
+    priorite: 4
+    intro: "Acouphènes, hyperacousie, bruit au travail, concerts et casques : comprendre, prévenir et se faire aider."
+    photos_defaut: ["Earplugs", "Hearing protection", "Ear protection", "Concert crowd", "Headphones", "Noise meter"]
+    filtre: 'acouphène|hyperacousie|bruit|décibel|\bdb\b|casque|écouteurs|concert|festival|protection auditive|bouchons d.oreille|nuisances sonores|traumatisme sonore|sifflement'
+    exclure: 'bruit de couloir|fait (du|grand) bruit|sans bruit|à bas bruit|élection|sondage|garde à vue'
+    consignes: *consignes_sante
+    flux:
+      - "https://www.bing.com/news/search?q=acouph%C3%A8nes&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=bruit%20sant%C3%A9%20audition&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=protection%20auditive&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=hyperacousie&format=rss&setlang=fr-FR&cc=FR"
+
+  - nom: Recherche et traitements
+    slug: recherche
+    menu: "Recherche"
+    quota: 1
+    priorite: 4
+    intro: "Études, essais cliniques, nouveaux médicaments, thérapie génique, chirurgie : les avancées de la recherche sur la vue et l'audition, expliquées sans exagération."
+    photos_defaut: ["Ophthalmology", "Medical research laboratory", "Retina", "Eye surgery", "Microscope", "Laboratory"]
+    filtre: 'étude|chercheur|recherche|essai clinique|traitement|thérapie|génique|médicament|chirurgie|greffe|implant|inserm|cnrs|institut de la vision|quinze.vingts|découverte|publiée|lancet|nature|innovation'
+    exclure: 'élection|sondage|garde à vue|recherche d.emploi|avis de recherche'
+    consignes: *consignes_sante
+    flux:
+      - "https://www.bing.com/news/search?q=recherche%20ophtalmologie&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=Institut%20de%20la%20Vision&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=nouveau%20traitement%20vue&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=th%C3%A9rapie%20g%C3%A9nique%20c%C3%A9cit%C3%A9&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=recherche%20surdit%C3%A9&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=Inserm%20vision%20audition&format=rss&setlang=fr-FR&cc=FR"
+
+  - nom: Prévention
+    slug: prevention
+    menu: "Prévention"
+    quota: 1
+    priorite: 3
+    intro: "Écrans, soleil, lumière bleue, sport, travail, conduite : protéger ses yeux et ses oreilles au quotidien, et savoir quand se faire dépister."
+    photos_defaut: ["Sunglasses", "Computer screen eyes", "Eye protection", "Safety glasses", "Eye drops", "Reading glasses"]
+    filtre: 'prévention|prévenir|protéger|protection|soleil|uv\b|lumière bleue|écran|dépistage|contrôle de la vue|examen|conduite|permis|travail|sport|ski|piscine|diabète|tabac|alimentation|campagne|journée mondiale|semaine (de la|nationale)'
+    exclure: 'élection|sondage|garde à vue|incendie|cyber|prévention routière (seule)'
+    consignes: *consignes_sante
+    flux:
+      - "https://www.bing.com/news/search?q=prot%C3%A9ger%20ses%20yeux&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=d%C3%A9pistage%20vue&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=lumi%C3%A8re%20bleue%20%C3%A9crans%20yeux&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=vue%20conduite%20permis&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=journ%C3%A9e%20mondiale%20de%20la%20vue&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=journ%C3%A9e%20nationale%20de%20l%27audition&format=rss&setlang=fr-FR&cc=FR"
+
+  - nom: Soins et remboursements
+    slug: soins
+    menu: "Soins"
+    quota: 1
+    priorite: 4
+    intro: "Délais chez l'ophtalmologiste, déserts médicaux, orthoptistes, 100 % Santé, remboursements des lunettes et des appareils auditifs côté patient."
+    photos_defaut: ["Ophthalmologist", "Eye examination", "Waiting room", "Hospital", "Optometry", "Medical office"]
+    filtre: 'délai|rendez-vous|désert médical|ophtalmologiste|orthoptist|ordonnance|100 ?% santé|reste à charge|rembours|sécurité sociale|assurance maladie|mutuelle|complémentaire|tarif|téléconsultation|hôpital|centre de santé|accès aux soins'
+    exclure: 'élection|sondage|garde à vue|retraite|chômage'
+    consignes: *consignes_sante
+    flux:
+      - "https://www.bing.com/news/search?q=d%C3%A9lai%20ophtalmologiste&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=ophtalmologistes%20d%C3%A9sert%20m%C3%A9dical&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=100%25%20sant%C3%A9%20lunettes%20appareils%20auditifs&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=remboursement%20lunettes&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=orthoptiste&format=rss&setlang=fr-FR&cc=FR"
+
+  - nom: International
+    slug: international
+    menu: "Monde"
+    quota: 1
+    secours: true      # ne publie que si l'actualité française n'a pas suffi
+    intro: "Études, traitements et décisions de santé publique à l'étranger sur la vue et l'audition, expliqués en français."
+    photos_defaut: ["Ophthalmology", "Eye examination", "Hearing aid", "Retina"]
+    filtre: 'myopia|macular|glaucoma|cataract|retina|dry eye|blindness|vision loss|ophthalm|hearing loss|deafness|tinnitus|hearing aid|cochlear|eye health|ear health'
+    exclure: 'stock|shares|nasdaq|deal|coupon|black friday|best .* to buy|celebrity|sport|webinar|podcast|obituary|sponsored'
+    consignes: |
+      Les dépêches sont en anglais et concernent souvent l'étranger. Règles impératives :
+      - Écris en français, avec une traduction fidèle : ne rajoute rien. Dis dès le chapeau dans quel pays cela se passe.
+      - Ne transpose jamais une règle ou un remboursement étranger à la France. Un traitement autorisé à l'étranger
+        (FDA, NHS…) ne l'est pas forcément en France : ne dis rien de la France si les textes n'en parlent pas.
+      - Mêmes règles de rigueur médicale : étude ≠ recommandation, essai ≠ traitement disponible.
+    flux:
+      - "https://www.bing.com/news/search?q=myopia%20study&format=rss&setlang=en-GB&cc=GB"
+      - "https://www.bing.com/news/search?q=macular%20degeneration%20treatment&format=rss&setlang=en-GB&cc=GB"
+      - "https://www.bing.com/news/search?q=hearing%20loss%20study&format=rss&setlang=en-GB&cc=GB"
+      - "https://www.bing.com/news/search?q=tinnitus%20research&format=rss&setlang=en-GB&cc=GB"
+      - "https://www.visionmonday.com/rss/eye-health/"
+      - "https://www.visionmonday.com/rss/ophthalmology/"
+
+# Pas de rubrique « conseils » (site neuf, rien de l'ancien site n'est repris).
+sections: []
