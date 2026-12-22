@@ -1,0 +1,32 @@
+{
+  "slug": "monaco-integre-etude-saphir-audition-alzheimer",
+  "titre": "Monaco intègre l’étude SAPHIR sur audition et Alzheimer",
+  "chapeau": "Le Centre Hospitalier Princesse Grace de Monaco rejoint l’étude clinique SAPHIR, portée par la biotech Cilcare, pour investiguer les liens entre troubles auditifs et maladies neurodégénératives. Cette recherche observationnelle multicentrique compare la prévalence de la synaptopathie cochléaire chez des patients atteints de troubles cognitifs légers, de la maladie de Parkinson et chez des volontaires sains âgés de 50 à 85 ans.",
+  "corps": "## Une étude multicentrique et prospective\nL’essai SAPHIR, classé en catégorie RIPH2, réunit trois sites français – Montpellier, Nîmes – et, depuis le 21 décembre 2026, le Centre Hospitalier Princesse Grace (CHPG) de Monaco. Il s’agit d’une étude observationnelle, prospective et transversale qui suit trois groupes de participants : des personnes présentant un trouble cognitif léger (MCI) à étiologie neurodégénérative, des patients diagnostiqués Parkinson et une cohorte témoin appariée selon l’âge. Chaque participant, âgé de 50 à 85 ans, est suivi lors de trois visites principales, avec la possibilité d’une consultation supplémentaire avec un oto‑rhino‑laryngologiste (ORL) pour la restitution des résultats.\n\n## Cibler la synaptopathie cochléaire comme marqueur précoce\nLe cœur du protocole repose sur l’évaluation détaillée de la fonction auditive. Les chercheurs cherchent à mesurer la fréquence de la synaptopathie cochléaire, définie comme une difficulté à comprendre la parole dans un environnement bruyant malgré un audiogramme tonal quasi normal. En parallèle, ils recueillent des bilans cognitifs approfondis, des prélèvements sanguins pour analyser les biomarqueurs plasmatiques associés à la maladie d’Alzheimer, ainsi que des examens audiométriques complets. L’étude porte également sur d’autres affections de l’oreille interne, telles que la surdité neurosensorielle, la neuropathie auditive et les perturbations de la compréhension verbale. Chez les patients Parkinson, l’équipe examine la surdité asymétrique et son éventuelle corrélation avec les symptômes moteurs.\n\n## Vers une meilleure compréhension des liens auditifs‑cognitifs\nEn combinant les données auditives, cognitives et biochimiques, le projet SAPHIR vise à identifier des signatures précoces qui pourraient éclairer la relation entre altérations de l’audition et apparition de pathologies neurodégénératives. Le CHPG apporte des équipements d’analyse de pointe et une équipe pluridisciplinaire expérimentée dans le dépistage précoce des troubles cognitifs. Les résultats attendus permettront d’affiner les stratégies de dépistage et, potentiellement, d’orienter de futures recherches sur des interventions ciblées.\n\nLes participants intéressés ou leurs proches sont invités à se rapprocher de leur médecin traitant ou d’un ORL pour obtenir des informations sur les critères d’inclusion et les modalités d’inscription à l’étude.",
+  "mots_cles": [
+    "audition",
+    "maladie d’Alzheimer",
+    "synaptopathie cochléaire",
+    "étude SAPHIR"
+  ],
+  "rubrique": "recherche",
+  "publie_le": "2026-12-22T17:26:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Medical_Research_Council%2C_Laboratory_of_Molecular_Biology_-_geograph.org.uk_-_3018493.jpg/1280px-Medical_Research_Council%2C_Laboratory_of_Molecular_Biology_-_geograph.org.uk_-_3018493.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "David P Howard",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Medical_Research_Council,_Laboratory_of_Molecular_Biology_-_geograph.org.uk_-_3018493.jpg",
+    "legende": "Medical Research Council, Laboratory of Molecular Biology",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Medical Research Council, Laboratory of Molecular Biology - geograph.org.uk - 3018493.jpg"
+  },
+  "sources": [
+    {
+      "media": "Presse Agence",
+      "titre": "MONACO : Célia Belline : « Faire progresser la recherche à la croisée de l’audition et de la santé cérébrale »",
+      "url": "https://presseagence.fr/monaco-celia-belline-faire-progresser-la-recherche-a-la-croisee-de-laudition-et-de-la-sante-cerebrale/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
