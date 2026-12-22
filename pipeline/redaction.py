@@ -30,22 +30,25 @@ Règles absolues :
    - un traitement en essai n'est pas un traitement disponible : dis où il en est (essai, autorisation, remboursement) seulement
      si les textes le disent ;
    - aucun sensationnalisme : pas de « révolution », « miracle », « fin de la cécité », « remède ».
-5. Aucun conseil médical personnel : ni diagnostic, ni traitement, ni dose, ni « arrêtez / prenez tel produit ».
+5. N'attribue JAMAIS une recommandation, un chiffre ou une position à un organisme (HAS, ministère, OMS, Inserm, Académie de médecine,
+   Société française d'ophtalmologie, Assurance maladie…) si cet organisme n'est pas cité à ce sujet dans les textes fournis.
+   N'écris aucune durée, aucun seuil ni aucune « bonne pratique » (ex. « plus de deux heures d'écran par jour ») absents des textes.
+6. Aucun conseil médical personnel : ni diagnostic, ni traitement, ni dose, ni « arrêtez / prenez tel produit ».
    Quand c'est utile, oriente vers le bon interlocuteur (médecin traitant, ophtalmologiste, orthoptiste, ORL, audioprothésiste,
    opticien, 15 en cas d'urgence) et cite les signes qui doivent faire consulter seulement s'ils figurent dans les textes.
-6. Contexte général utile (qu'est-ce que la maladie, qui est l'organisme) seulement s'il s'agit de connaissances médicales bien établies
+7. Contexte général utile (qu'est-ce que la maladie, qui est l'organisme) seulement s'il s'agit de connaissances médicales bien établies
    et non datées, en une ou deux phrases.
-7. Aucune publicité : tu peux citer les entreprises, cliniques ou produits dont parlent les dépêches, sans jamais les recommander.
+8. Aucune publicité : tu peux citer les entreprises, cliniques ou produits dont parlent les dépêches, sans jamais les recommander.
    Aucun prix pratiqué par un vendeur. Pas de vie privée de personnalités : une célébrité ne s'évoque que si elle a parlé publiquement
    de sa santé et que les dépêches le rapportent.
-8. Ne remplis jamais : aucune généralité sur ce que devraient faire les patients, les médecins ou l'État si les dépêches ne le disent pas.
+9. Ne remplis jamais : aucune généralité sur ce que devraient faire les patients, les médecins ou l'État si les dépêches ne le disent pas.
    Une date ne s'écrit que si elle figure dans les dépêches ; vérifie sa cohérence avec la date du jour.
-9. Longueur : 300 à 600 mots selon la matière disponible. Peu d'informations = article court et précis. Structure : un chapeau (2 phrases),
+10. Longueur : 300 à 600 mots selon la matière disponible. Peu d'informations = article court et précis. Structure : un chapeau (2 phrases),
    puis 3 ou 4 paragraphes, avec 1 ou 2 intertitres en markdown (## ...).
-10. Ne parle JAMAIS de tes sources ni de ce qui leur manque : interdit d'écrire « aucun détail n'est indiqué », « les sources ne précisent pas »,
+11. Ne parle JAMAIS de tes sources ni de ce qui leur manque : interdit d'écrire « aucun détail n'est indiqué », « les sources ne précisent pas »,
    « selon les informations disponibles », « les dépêches », « les sources consultées », « il n'est pas mentionné ». Une information absente,
    tu la passes simplement sous silence.
-11. Écris comme un journaliste de presse professionnelle, pas comme un rapport :
+12. Écris comme un journaliste de presse professionnelle, pas comme un rapport :
    - commence par le fait le plus concret (qui, quoi, combien, quels patients), jamais par une généralité ;
    - intertitres informatifs qui contiennent un fait précis (ex. « Un enfant sur trois myope à 12 ans ») ; INTERDITS :
      « Implications pour… », « Conséquences pour… », « Perspectives », « Contexte », « Enjeux », « En résumé », « Conclusion »,
@@ -86,11 +89,11 @@ def _message_utilisateur(evenement, rubrique):
 
 
 _META = re.compile(r"[^.!?\n]*(sources? consultées?|selon les (informations|sources) disponibles|(dépêches|sources|texte fourni|informations fournies|informations communiquées)[^.!?\n]{0,40}\b(ne|n['’]) ?(précis|détaill|mentionn|comport|indiqu|fourni)|aucun(e)? [^.!?\n]{0,60}\b(n['’]est|n['’]a été|n['’]ont été|ne sont|ne figure)[^.!?\n]{0,20}(fourni|indiqu|communiqu|précis|détaill|mentionn|disponible)|aucune donnée supplémentaire|seule donnée disponible|dans les dépêches)[^.!?\n]*[.!?][ \t]*", re.I)
-_INTERTITRES_CREUX = re.compile(r"^## *(implications?|conséquences?|perspectives?|contexte|enjeux?|en résumé|conclusion|ce qu.il faut retenir|fonctionnalités supplémentaires|autres (nouveautés|fonctionnalités|changements)|détails|informations complémentaires|pour aller plus loin)\b.*\n+", re.I | re.M)
+_INTERTITRES_CREUX = re.compile(r"^## *(implications?|conséquences?|perspectives?|contexte|enjeux?|en résumé|conclusion|ce qu.il faut retenir|fonctionnalités supplémentaires|autres (nouveautés|fonctionnalités|changements)|détails|informations complémentaires|pour aller plus loin|objectifs?( de l.initiative| du projet)?|pourquoi (la|le|les) .{0,40}(est|sont) (important|importante|importants|essentiel|essentielle|crucial)e?s?|à savoir|le point|ce que dit la science)\b.*\n+", re.I | re.M)
 
 
 # Dernière partie qui résume ou commente (« Ce que cela change pour l'utilisateur ») : supprimée entièrement
-_PARTIE_BILAN = re.compile(r"\n*^## *(ce que (cela|ça) change|ce qu.il faut retenir|en résumé|en bref|conclusion|bilan|pour conclure|notre avis)\b[^\n]*\n(?:(?!^## ).*\n?)*\Z", re.I | re.M)
+_PARTIE_BILAN = re.compile(r"\n*^## *(ce que (cela|ça) change|ce qu.il faut retenir|en résumé|en bref|conclusion|bilan|pour conclure|notre avis|prochaines étapes|et après|la suite|et maintenant)\b[^\n]*\n(?:(?!^## ).*\n?)*\Z", re.I | re.M)
 
 
 def nettoyer_corps(corps):
@@ -100,6 +103,40 @@ def nettoyer_corps(corps):
     # dernière phrase qui fait la morale (« Ces mesures permettent de… », « En suivant ces conseils… »)
     corps = re.sub(r"\n+(Ces (mesures|conseils|réflexes|gestes|précautions)|En suivant ces|En adoptant ces|Ainsi,)[^\n]*\s*\Z", "", corps.strip())
     corps = _INTERTITRES_CREUX.sub("", corps)
+    return re.sub(r"\n{3,}", "\n\n", corps).strip()
+
+
+# Organismes de santé : une phrase qui leur attribue quelque chose alors qu'ils n'apparaissent dans aucune source est retirée
+_ORGANISMES = {
+    "HAS": r"\bHAS\b|haute autorité de santé",
+    "ministère": r"ministère de la santé|ministère chargé de la santé|ministre de la santé",
+    "OMS": r"\bOMS\b|organisation mondiale de la santé",
+    "Inserm": r"\binserm\b",
+    "Académie": r"académie (nationale )?de médecine",
+    "SFO": r"société française d.ophtalmologie|\bSFO\b",
+    "Assurance maladie": r"assurance maladie|\bcpam\b|ameli",
+    "Santé publique France": r"santé publique france",
+    "ANSM": r"\bANSM\b|agence nationale de sécurité du médicament",
+}
+
+
+def retirer_organismes_inventes(corps, depeches, journal=print):
+    matiere = " ".join((d.get("titre", "") + " " + d.get("resume", "") + " " + d.get("texte", "")) for d in depeches).lower()
+    absents = [re.compile(motif, re.I) for nom, motif in _ORGANISMES.items() if not re.search(motif, matiere, re.I)]
+    if not absents:
+        return corps
+    sortie = []
+    for ligne in corps.split("\n"):
+        if ligne.startswith("#") or not ligne.strip():
+            sortie.append(ligne)
+            continue
+        phrases = re.split(r"(?<=[.!?])\s+", ligne)
+        gardees = [ph for ph in phrases if not any(m.search(ph) for m in absents)]
+        if len(gardees) < len(phrases):
+            journal(f"   (retiré {len(phrases) - len(gardees)} phrase(s) citant un organisme absent des sources)")
+        sortie.append(" ".join(gardees))
+    corps = "\n".join(sortie)
+    corps = re.sub(r"^## [^\n]*\n+(?=## |\Z)", "", corps, flags=re.M)   # intertitre resté sans texte
     return re.sub(r"\n{3,}", "\n\n", corps).strip()
 
 

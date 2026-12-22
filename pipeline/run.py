@@ -147,6 +147,7 @@ def main(journal=print):
                 raise
             return False
         art["corps"] = redaction.nettoyer_corps(art["corps"])
+        art["corps"] = redaction.retirer_organismes_inventes(art["corps"], ev["depeches"], journal)
         art["chapeau"] = redaction.nettoyer_corps(art["chapeau"]) or art["chapeau"]
         nb_mots = compter_mots(art["chapeau"] + " " + art["corps"])
         if nb_mots < cfg["publication"]["mots_min"]:
