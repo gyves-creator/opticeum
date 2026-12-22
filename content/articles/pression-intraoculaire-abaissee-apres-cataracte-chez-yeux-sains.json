@@ -1,0 +1,33 @@
+{
+  "slug": "pression-intraoculaire-abaissee-apres-cataracte-chez-yeux-sains",
+  "titre": "Pression intraoculaire abaissée après cataracte chez les yeux sains",
+  "chapeau": "Une étude sud‑coréenne montre que la chirurgie de la cataracte fait baisser la pression intraoculaire six mois après l’intervention chez les patients sans glaucome. Aucun effet similaire n’est observé chez les yeux atteints de glaucome à tension normale sous traitement médicamenteux.",
+  "corps": "## Baisse de la pression intraoculaire après cataracte chez les yeux non glaucomateux\nUne équipe de la Yonsei University College of Medicine, à Séoul, a analysé les dossiers de patients ayant subi une extraction de cataracte. Six mois après l’opération, les yeux qui ne présentaient aucune autre affection oculaire ont affiché une diminution notable de la pression intraoculaire (IOP), mesure de la tension à l’intérieur de l’œil.\n\n## Absence d’effet chez les glaucomes à tension normale traités\nChez les patients atteints de glaucome à tension normale (NTG) et recevant un traitement médicamenteux, la même étude n’a pas détecté de réduction significative de l’IOP après la chirurgie. Les auteurs soulignent que l’absence d’arrêt des traitements pendant la période d’observation doit être prise en compte, car les résultats reflètent l’effet de la cataracte sous traitement continu.\n\n## Caractéristiques de l’étude\nIl s’agit d’une étude rétrospective réalisée dans un seul centre, publiée en ligne le 15 décembre dans le *Journal of Cataract & Refractive Surgery*. Le suivi des patients s’est limité à six mois et le nombre de cas de NTG était restreint, limitant les analyses de sous‑groupes. Le financement provient de la National Research Foundation of Korea et du Yongin Severance Hospital, et les auteurs déclarent ne pas avoir d’intérêts financiers ou de propriété liés à la recherche.\n\nLes patients concernés sont ceux qui envisagent une chirurgie de la cataracte. En cas de doute sur l’impact de l’opération sur la pression oculaire, notamment chez les porteurs de glaucome, il est recommandé de consulter un ophtalmologiste pour un suivi personnalisé.",
+  "mots_cles": [
+    "cataracte",
+    "pression intraoculaire",
+    "glaucome à tension normale",
+    "chirurgie oculaire",
+    "étude coréenne"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-22T11:17:49+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Yeonsei_university_2011_%2816%29.JPG/1280px-Yeonsei_university_2011_%2816%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "콩가루",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Yeonsei_university_2011_(16).JPG",
+    "legende": "연세대학교 전경 This file was uploaded with Commonist .",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Yeonsei university 2011 (16).JPG"
+  },
+  "sources": [
+    {
+      "media": "Medscape",
+      "titre": "Cataract Surgery Linked to Reduced Intraocular Pressure at 6 Months in Eyes Without Glaucoma",
+      "url": "https://www.medscape.com/viewarticle/cataract-surgery-lowers-iop-nonglaucomatous-eyes-not-2026a1001dne"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
