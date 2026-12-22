@@ -1,0 +1,33 @@
+{
+  "slug": "light-vision-prepare-centaine-lunettes-intelligentes-dmla",
+  "titre": "Light Vision prépare une centaine de lunettes intelligentes pour la DMLA",
+  "chapeau": "Une entreprise parisienne développe des lunettes équipées d’une caméra et d’un logiciel de contraste pour aider les patients atteints de dégénérescence maculaire liée à l’âge. Environ 12 % des personnes de 65 à 75 ans sont concernées, et la société prévoit de les mettre à disposition d’ici la fin de l’année.",
+  "corps": "## 12 % des 65‑75 ans touchés par la DMLA\nLa dégénérescence maculaire liée à l’âge (DMLA) résulte d’une détérioration progressive de la macula, la partie centrale de la rétine, et constitue la première cause de déficience visuelle après 50 ans. Selon les données fournies, près de 12 % des personnes âgées de 65 à 75 ans en sont atteintes, avec une prévision d’augmentation d’environ 50 % d’ici 2020 en raison du vieillissement de la population.\n\n## Light Vision mise sur des lunettes « intelligentes »\nLight Vision, jeune start‑up née en 2011 au sein de l’incubateur de l’Institut de la Vision à Paris, travaille depuis plusieurs années sur un dispositif d’aide à la vision. Le président Daniel Aït‑Yahiatène a présenté lors du Congrès Vision Innovation du 10 février à la Maison de l’UNESCO que la société prévoit de livrer une centaine de lunettes intelligentes aux premiers patients dès la fin de l’année.\n\n## Fonctionnement du prototype\nLe premier prototype, réalisé en 2014, intègre une petite caméra qui capte le champ visuel extérieur. Le flux vidéo est ensuite traité par un logiciel développé en interne, capable d’augmenter les contrastes et même d’inverser les couleurs pour optimiser la perception des personnes atteintes de DMLA. Le concept a d’abord été validé en 2012 sur des volontaires, puis un démonstrateur a été finalisé à la mi‑2013 avant la production du prototype fil de fer.\n\n## Vers une mise à disposition\nLes patients souhaitant explorer ce type d’aide visuelle sont invités à en parler à leur ophtalmologiste, qui pourra les orienter vers les essais en cours ou les dispositifs déjà disponibles.",
+  "mots_cles": [
+    "DMLA",
+    "lunettes intelligentes",
+    "Light Vision",
+    "aide à la vision",
+    "prévalence maculaire"
+  ],
+  "rubrique": "maladies-yeux",
+  "publie_le": "2026-12-22T11:16:55+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Ophthalmology_waiting_hall_Hospital_Cameroon_12.jpg/1280px-Ophthalmology_waiting_hall_Hospital_Cameroon_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Happi Raphael",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ophthalmology_waiting_hall_Hospital_Cameroon_12.jpg",
+    "legende": "This is an image with the theme \" Health and Wellness in Africa \" from:",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Ophthalmology waiting hall Hospital Cameroon 12.jpg"
+  },
+  "sources": [
+    {
+      "media": "Techniques de l'Ingénieur",
+      "titre": "DMLA : Light Vision développe une paire de lunettes « intelligente »",
+      "url": "https://www.techniques-ingenieur.fr/actualite/articles/dmla-light-vision-developpe-une-paire-de-lunettes-intelligente-11491/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
