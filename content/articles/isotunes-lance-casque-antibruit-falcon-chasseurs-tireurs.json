@@ -1,0 +1,33 @@
+{
+  "slug": "isotunes-lance-casque-antibruit-falcon-chasseurs-tireurs",
+  "titre": "ISOtunes lance le casque antibruit Falcon pour chasseurs et tireurs",
+  "chapeau": "Le nouveau casque électronique Falcon d'ISOtunes promet une protection auditive active pour les amateurs de chasse et de tir sportif. À 229 €, il combine réduction de bruit impulsif, amplification des sons ambiants et connectivité Bluetooth.",
+  "corps": "## Atténuation ultra‑rapide des bruits de détonation\nLe Falcon détecte les impulsions sonores, comme les coups de feu, grâce à la fonction Tactical Sound Control (TSC). Le dispositif réagit en moins de 2 millisecondes pour diminuer le niveau sonore. Selon le fabricant, la réduction atteint 21 dB selon la norme NNR (Noise Reduction Rating, indice de protection utilisé aux États‑Unis) et 27 dB selon la mesure européenne SNR (Single Number Rating). Cette atténuation vise à prévenir les lésions auditives irréversibles souvent observées chez les tireurs et les chasseurs.\n\n## Amplification des sons ambiants pour rester vigilant\nContrairement à un simple bouchon, le casque amplifie les bruits de l’environnement – conversations, pas, signaux de sécurité – jusqu’à huit fois. Cette fonction permet de garder une bonne perception du terrain sans retirer le casque, un critère essentiel en battue ou sur le stand de tir. Le volume des contenus audio est limité à 82 dB par la technologie SafeMax, afin de respecter les seuils de sécurité recommandés pour l’audition.\n\n## Connectivité et autonomie pour les longues sessions\nLe Falcon intègre le Bluetooth 5.4, offrant une portée annoncée de 10 m. Il permet de connecter un smartphone pour écouter de la musique, des podcasts ou passer des appels, tout en conservant la protection auditive. L’autonomie est de 15 heures avec le Bluetooth activé, et peut atteindre 40 heures lorsque seules les fonctions TSC et réduction du bruit sont utilisées. Le casque se recharge par USB‑C, une première pour ce type d’équipement, mais il reste compatible avec deux piles AAA en cas de besoin.\n\n## Conception robuste et confortable\nLe dispositif est certifié IP56, garantissant une protection contre l’eau et la poussière adaptée aux conditions extérieures. Avec un poids de 346 g, il reste léger grâce à des coussinets en gel fournis d’origine. L’arceau ergonomique et le profil bas sont conçus pour ne pas gêner l’épaulement d’une arme à feu, facilitant ainsi le tir naturel.\n\nLes chasseurs et tireurs souhaitant une protection auditive active sont invités à se rapprocher d’un audioprothésiste ou d’un ORL (oto‑rhinolaryngologiste) pour évaluer leurs besoins spécifiques et vérifier la conformité du casque aux exigences individuelles.",
+  "mots_cles": [
+    "casque antibruit",
+    "chasse",
+    "tir sportif",
+    "protection auditive",
+    "Bluetooth"
+  ],
+  "rubrique": "acouphenes-bruit",
+  "publie_le": "2026-12-22T10:27:20+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Earplug_fitting.png/1280px-Earplug_fitting.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "CAPT William J. Murphy, Ph.D., Christa L. Themann, MA, CCC-A,CAPT Chucri (Chuck) A. Kardous, MS, PE, and CAPT David C. B",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Earplug_fitting.png",
+    "legende": "Badly-inserted earplug, semi-inserted earplug, and properly-inserted earplug",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Earplug fitting.png"
+  },
+  "sources": [
+    {
+      "media": "chassons",
+      "titre": "ISOtunes Falcon : un nouveau casque antibruit Bluetooth pour les chasseurs et tireurs",
+      "url": "https://www.chassons.com/equipement/vetements-et-accessoires-de-chasse/isotunes-falcon-un-nouveau-casque-antibruit-bluetooth-pour-les-chasseurs-et-tireurs/437557/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
