@@ -1,0 +1,33 @@
+{
+  "slug": "ecouter-musique-smartphone-mettre-sante-auditive-danger",
+  "titre": "Écouter de la musique sur smartphone sans mettre sa santé auditive en danger",
+  "chapeau": "Le volume et la durée d’écoute sont autant de leviers pour protéger ses oreilles, surtout dans les transports bruyants. L’Organisation mondiale de la santé (OMS) et les Centres américains de contrôle et de prévention des maladies (CDC) donnent des repères simples à appliquer au quotidien.",
+  "corps": "## Un volume inférieur à 60 % du maximum recommandé\nL’OMS indique que le réglage du volume d’un téléphone ne doit pas dépasser 60 % de la puissance maximale de l’appareil. Cette consigne reste indicative, car l’intensité sonore varie d’un modèle à l’autre. En pratique, il s’agit de choisir un niveau qui permet d’entendre clairement la musique sans devoir forcer le son, même dans un environnement bruyant.\n\n## Limiter le temps d’exposition et prendre des pauses\nLes CDC soulignent que la durée d’écoute influe directement sur le risque de perte auditive. Ils encouragent à réduire le niveau sonore et à interrompre les sessions d’écoute pour laisser les oreilles se reposer. L’OMS ajoute que les séances prolongées doivent être raccourcises, notamment lorsqu’on utilise des écouteurs dans un bus, un métro ou tout autre lieu où le bruit ambiant pousse à augmenter le volume.\n\n## Choisir le bon équipement pour réduire le volume\nDans les transports bruyants, des écouteurs bien ajustés ou un casque à réduction de bruit permettent de maintenir un niveau sonore bas sans perdre la clarté du son. Certains smartphones intègrent des fonctions de suivi de l’exposition sonore : elles affichent des alertes et, selon le modèle, limitent automatiquement le volume.\n\n## Quand consulter un professionnel de santé\nDes sifflements persistants dans les oreilles (tinnitus) ou une nouvelle difficulté à suivre une conversation sont des signaux d’alarme. Dans ces cas, il est recommandé de prendre rendez‑vous avec un professionnel de l’audition – ophtalmologiste, ORL ou audioprothésiste – pour un contrôle complet.",
+  "mots_cles": [
+    "audition",
+    "volume",
+    "écouteurs",
+    "prévention",
+    "tinnitus"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-22T13:56:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/World_Health_Organisation_headquarters%2C_Geneva%2C_north_and_west_sides_2007.jpg/1280px-World_Health_Organisation_headquarters%2C_Geneva%2C_north_and_west_sides_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Yann Forget",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:World_Health_Organisation_headquarters,_Geneva,_north_and_west_sides_2007.jpg",
+    "legende": "World Health Organisation headquarters, Geneva, north and west sides.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:World Health Organisation headquarters, Geneva, north and west sides 2007.jpg"
+  },
+  "sources": [
+    {
+      "media": "beninwebtv",
+      "titre": "Musique sur smartphone : comment protéger son audition sans renoncer à ses playlists",
+      "url": "https://beninwebtv.bj/musique-smartphone-proteger-audition-volume/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
