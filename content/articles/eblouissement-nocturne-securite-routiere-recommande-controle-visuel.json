@@ -1,0 +1,32 @@
+{
+  "slug": "eblouissement-nocturne-securite-routiere-recommande-controle-visuel",
+  "titre": "Éblouissement nocturne : la Sécurité routière recommande un contrôle visuel régulier",
+  "chapeau": "La Sécurité routière incite les conducteurs de plus de 45 ans à faire vérifier leur vue tous les cinq ans, voire tous les deux à trois ans après 65 ans, dès l’apparition d’un éblouissement. Un examen chez l’ophtalmologiste reste indispensable pour identifier la cause, notamment la cataracte, et éviter de conduire la nuit en cas de gêne.",
+  "corps": "## Un contrôle tous les cinq ans dès 45 ans\nLe dépliant « La vue », publié par la Délégation à la sécurité routière et actualisé en février 2026, classe l’éblouissement par les phares comme un signe d’alerte visuel. Il conseille aux conducteurs âgés de 45 ans et plus de consulter un ophtalmologiste au moins une fois tous les cinq ans. Au‑delà de 65 ans, la fréquence recommandée passe à un examen tous les deux à trois ans. Cette mesure n’est pas obligatoire ; le conducteur doit toutefois s’assurer de disposer d’une vision suffisante pour conduire.\n\n## Quand l’éblouissement impose d’arrêter la conduite nocturne\nLe même document indique clairement que, si l’on est gêné par les lumières des véhicules en sens inverse ou si la visibilité diminue la nuit, il faut cesser de conduire après le crépuscule et prendre rendez‑vous avec un ophtalmologiste. L’arrêté du 28 mars 2022, rappelé par l’Observatoire national interministériel de la sécurité routière (ONISR), précise qu’une acuité visuelle inférieure à 5/10 avec les deux yeux ouverts rend la conduite incompatible.\n\n## Le rôle de l’ophtalmologiste et les causes possibles\nL’éblouissement n’est pas en soi un diagnostic ; il peut résulter d’une mauvaise adaptation du faisceau lumineux des véhicules ou de troubles oculaires comme la cataracte, où le cristallin perd de sa transparence. Seul un professionnel de la vue peut déterminer l’origine du symptôme et proposer un traitement adapté. Les lunettes teintées pour la nuit, notamment les modèles jaunes, n’ont pas d’effet prouvé sur ce type de gêne, selon les informations du même article.\n\n## Que faire en cas de gêne persistante ?\nToute gêne récurrente lors du croisement de véhicules doit être signalée à un ophtalmologiste, même si le contrôle prévu n’est pas encore arrivé. Le dépliant souligne que les signes d’alerte s’appliquent à tout âge et ne sont pas liés à la date du dernier examen.\n\nEn cas de doute sur son aptitude à conduire, le conducteur doit s’abstenir de prendre le volant la nuit et solliciter un avis médical auprès d’un ophtalmologiste ou d’un orthoptiste.",
+  "mots_cles": [
+    "éblouissement",
+    "contrôle visuel",
+    "cataracte",
+    "conduite nocturne",
+    "Sécurité routière"
+  ],
+  "rubrique": "prevention",
+  "publie_le": "2026-12-22T14:26:40+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Fu%C3%9Fg%C3%A4ngerunfall_in_Stuttgart.JPG/1280px-Fu%C3%9Fg%C3%A4ngerunfall_in_Stuttgart.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Christoph Hoffmann",
+    "licence": "CC BY-SA 2.0 de",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Fu%C3%9Fg%C3%A4ngerunfall_in_Stuttgart.JPG",
+    "legende": "Security advice from the police after a traffic accident involving a pedestrian, seen in Stuttgart",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "JeChange",
+      "titre": "Gêné par les phares d'en face ? Le contrôle de la vue est recommandé tous les 5 ans après 45 ans",
+      "url": "https://www.jechange.fr/assurance/auto/news/gene-phares-en-face-signal-controle-vue-tous-5-ans-apres-45-ans"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
