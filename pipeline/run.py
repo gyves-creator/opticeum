@@ -137,6 +137,13 @@ def main(journal=print):
             tous_liens = [d["lien"] for d in ev["depeches"] if d["lien"]]
             ev["depeches"] = [d for d in ev["depeches"] if len(d.get("texte", "")) > 150]
             liens_utilises.update(tous_liens)
+            # article ancien republié (ex. un texte de 2015 que le moteur présente comme récent) : jamais en « actualité »
+            import re as _re
+            annee = maintenant().year
+            annees = [int(a) for d in ev["depeches"] for a in _re.findall(r"\b(20[0-4]\d)\b", d.get("texte", ""))]
+            if annees and max(annees) < annee - 1:
+                journal(f"   ✗ source ancienne (années citées jusqu'à {max(annees)} seulement), sujet ignoré")
+                return False
         try:
             art, modele = redaction.rediger(ev, rub, cfg, journal)
             echecs_ia[0] = 0
