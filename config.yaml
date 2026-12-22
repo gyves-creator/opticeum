@@ -41,12 +41,12 @@ publication:
     14: 1
     18: 1
   fenetre_heures: 48
-  mots_min: 280
+  mots_min: 250
   matiere_min: 400
-  medias_exclus: ["note", "note.com", "medium", "medium.com", "reddit", "reddit.com", "quora", "substack", "substack.com", "blogspot", "wordpress.com", "tumblr", "over-blog", "hautetfort", "jeuxvideo.com", "linkedin.com", "facebook.com", "x.com", "twitter.com", "youtube.com", "dealabs", "ma-reduc", "igraal", "poulpeo", "macrumors forums", "forum", "forums", "xda-developers.com", "commentcamarche.net", "lesbonsplans", "bons-plans", "bonplan", "radins.com", "promo", "cdiscount.com", "amazon.fr", "amazon.com", "doctissimo", "doctissimo.fr", "santemagazine forum", "aufeminin", "journaldesfemmes forum", "passeportsante forum", "topsante forum", "naturopathe", "alternativesante", "nexus", "lelibrepenseur", "francesoir"]
+  medias_exclus: ["note", "note.com", "medium", "medium.com", "reddit", "reddit.com", "quora", "substack", "substack.com", "blogspot", "wordpress.com", "tumblr", "over-blog", "hautetfort", "jeuxvideo.com", "linkedin.com", "facebook.com", "x.com", "twitter.com", "youtube.com", "dealabs", "ma-reduc", "igraal", "poulpeo", "macrumors forums", "forum", "forums", "xda-developers.com", "commentcamarche.net", "lesbonsplans", "bons-plans", "bonplan", "radins.com", "promo", "cdiscount.com", "amazon.fr", "amazon.com", "doctissimo", "doctissimo.fr", "santemagazine forum", "aufeminin", "journaldesfemmes forum", "passeportsante forum", "topsante forum", "naturopathe", "alternativesante", "nexus", "lelibrepenseur", "francesoir", "msn.com", "zonebourse.com"]
   # Exclus de toutes les rubriques : promos et bons plans, bourse, sport, people et vie privée, faits divers sans lien,
   # médecines non prouvées présentées comme des traitements
-  exclure_partout: 'bon(s)? plan|code(s)? promo|\bpromo(s|tion)?\b|soldes|black friday|vente(s)? flash|\bdeal\b|\bbourse\b|cac ?40|wall street|cours de l.action|dividende|\bcrypto|bitcoin|football|ligue 1|ligue des champions|rugby|tennis|jeux olympiques|formule 1|cyclisme|\bpeople\b|téléréalité|horoscope|astrolog|homéopath|naturopath|remède (de grand.mère|naturel|miracle)|guérir (sa|la) (myopie|vue) naturellement|sans lunettes en \d+ jours|exercices? (pour|qui) (guérir|supprimer)|meurtre|homicide|féminicide|braquage|garde à vue|œil (au beurre noir|de moscou)|coup d.œil|à vue d.œil|en vue de|point de vue|vue (sur la mer|imprenable|panoramique)|perdu de vue|audition (du|de la|devant|au|à l.assemblée) |auditionné|commission d.enquête|casting|the voice|star academy|nouvelle star|audition à l.aveugle'
+  exclure_partout: 'bon(s)? plan|code(s)? promo|\bpromo(s|tion)?\b|soldes|black friday|vente(s)? flash|\bdeal\b|\bbourse\b|cac ?40|wall street|cours de l.action|dividende|\bcrypto|bitcoin|football|ligue 1|ligue des champions|rugby|tennis|jeux olympiques|formule 1|cyclisme|\bpeople\b|téléréalité|horoscope|astrolog|homéopath|naturopath|remède (de grand.mère|naturel|miracle)|guérir (sa|la) (myopie|vue) naturellement|sans lunettes en \d+ jours|exercices? (pour|qui) (guérir|supprimer)|meurtre|homicide|féminicide|braquage|garde à vue|œil (au beurre noir|de moscou)|coup d.œil|à vue d.œil|en vue de|point de vue|vue (sur la mer|imprenable|panoramique)|perdu de vue|audition (du|de la|devant|au|à l.assemblée) |auditionné|commission d.enquête|casting|the voice|star academy|nouvelle star|audition à l.aveugle|lance (un|une|son|sa|ses) (nouveau|nouvelle)|nouveau (casque|modèle|produit)|disponible (à la vente|en précommande)|précommande|prix de lancement|\bfda\b.*510\(k\)'
 
 newsletter:                      # désactivée pour le moment (formulaire vide = masqué, workflow sans horaire)
   nom: "La semaine santé vue et audition"
@@ -157,7 +157,7 @@ rubriques:
     intro: "Acouphènes, hyperacousie, bruit au travail, concerts et casques : comprendre, prévenir et se faire aider."
     photos_defaut: ["Earplugs", "Hearing protection", "Ear protection", "Concert crowd", "Headphones", "Noise meter"]
     filtre: 'acouphène|hyperacousie|bruit|décibel|\bdb\b|casque|écouteurs|concert|festival|protection auditive|bouchons d.oreille|nuisances sonores|traumatisme sonore|sifflement'
-    exclure: 'bruit de couloir|fait (du|grand) bruit|sans bruit|à bas bruit|élection|sondage|garde à vue'
+    exclure: 'bruit de couloir|fait (du|grand) bruit|sans bruit|à bas bruit|élection|sondage|garde à vue|chasse|chasseur|\btir\b|tireur|bluetooth|gaming|casque (audio|sans fil|gamer)|écouteurs? (sans fil|bluetooth)|test du|notre avis'
     consignes: *consignes_sante
     flux:
       - "https://www.bing.com/news/search?q=acouph%C3%A8nes&format=rss&setlang=fr-FR&cc=FR"
@@ -238,8 +238,7 @@ rubriques:
       - "https://www.bing.com/news/search?q=macular%20degeneration%20treatment&format=rss&setlang=en-GB&cc=GB"
       - "https://www.bing.com/news/search?q=hearing%20loss%20study&format=rss&setlang=en-GB&cc=GB"
       - "https://www.bing.com/news/search?q=tinnitus%20research&format=rss&setlang=en-GB&cc=GB"
-      - "https://www.visionmonday.com/rss/eye-health/"
-      - "https://www.visionmonday.com/rss/ophthalmology/"
+      - "https://www.bing.com/news/search?q=glaucoma%20study&format=rss&setlang=en-GB&cc=GB"
 
 # Pas de rubrique « conseils » (site neuf, rien de l'ancien site n'est repris).
 sections: []
