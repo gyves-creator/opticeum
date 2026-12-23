@@ -1,0 +1,33 @@
+{
+  "slug": "teleophtalmologie-chez-afflelou-rdv-moins-semaine",
+  "titre": "Téléophtalmologie chez Afflelou : RDV en moins d’une semaine",
+  "chapeau": "L’enseigne Afflelou de Castelsarrasin propose une téléophtalmologie permettant d’obtenir un examen complet en moins d’une semaine. La consultation, d’une durée d’environ trente minutes, coûte 9 €, avance remboursée par les mutuelles.",
+  "corps": "## Un service rapide et peu coûteux\nLe magasin Afflelou de Castelsarrasin a mis en place une téléconsultation guidée par un orthoptiste. Le patient s’installe dans une cabine dédiée, insère sa carte Vitale puis, via visioconférence, l’orthoptiste oriente les examens (correction visuelle, fond d’œil, paramètres de vision) grâce à une caméra. Les données sont transmises en temps réel à un ophtalmologue qui, après une seconde visioconférence, délivre un diagnostic, une ordonnance ou une orientation vers une consultation spécialisée. La prestation dure environ trente minutes, est conventionnée secteur 1 et nécessite une avance de frais de 9 €, remboursée par les mutuelles.\n\n## Limites et conditions d’accès\nLe dispositif est ouvert aux personnes à partir de 16 ans, mais il ne remplace pas une consultation classique pour les patients présentant des pathologies lourdes. Derrière les écrans, près de 150 orthoptistes et ophtalmologues salariés par Medadom interviennent depuis toute la France. Afflelou indique réaliser jusqu’à 50 téléconsultations par mois, et le service est également proposé par l’enseigne Générale d’Optique à Castelsarrasin.\n\n## Comment se faire dépister\nPour les problèmes de vision courants – lunettes cassées, renouvellement de lentilles ou besoin d’un contrôle rapide – la téléophtalmologie offre une alternative aux longs délais d’attente chez les ophtalmologues. En cas de symptômes graves ou de suspicion de pathologie lourde, il reste recommandé de consulter directement un ophtalmologue ou de se rendre aux urgences ophtalmologiques.",
+  "mots_cles": [
+    "téléophtalmologie",
+    "opticien",
+    "consultation rapide",
+    "remboursement",
+    "orthoptiste"
+  ],
+  "rubrique": "soins",
+  "publie_le": "2026-12-23T15:26:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Alain_Afflelou_Marly-le-Roi_1.jpg/1280px-Alain_Afflelou_Marly-le-Roi_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Sn-wp78",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alain_Afflelou_Marly-le-Roi_1.jpg",
+    "legende": "Entrée de l'opticien Alain Afflelou de Marly-le-Roi",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Alain Afflelou Marly-le-Roi 1.jpg"
+  },
+  "sources": [
+    {
+      "media": "La Dépêche",
+      "titre": "Téléophtalmologie chez l'opticien : un rendez-vous en moins d'une semaine, 30 min, 9 €",
+      "url": "https://www.ladepeche.fr/2026/12/23/teleophtalmologie-chez-lopticien-un-rendez-vous-en-moins-dune-semaine-30-min-9-eur-13717474.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
