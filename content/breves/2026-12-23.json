@@ -52,5 +52,23 @@
     "titres_sources": [
       "Père d’un garçon malentendant, il va courir 2 027 km au profit de l’Unapeda"
     ]
+  },
+  {
+    "titre": "Dépistage gratuit de la cataracte à La Soukra le 23 janvier",
+    "texte": "Une séance de dépistage de la cataracte aura lieu le 23 janvier 2027 à la maison des jeunes de La Soukra, de 9 h à 13 h. Un examen spécialisé évaluera les besoins en chirurgie gratuite.",
+    "rubrique": "maladies-yeux",
+    "publie_le": "2026-12-23T15:56:56+00:00",
+    "titres_sources": [
+      "La Soukra : dépistage de la cataracte le 23 janvier en vue d’opérations gratuites"
+    ]
+  },
+  {
+    "titre": "Hospitalisations pour bronchiolite à leur plus bas niveau cet hiver",
+    "texte": "Les admissions pour bronchiolite sont au plus bas depuis longtemps cet hiver dans les Pays de la Loire, alors que la grippe se répand. Les nouveaux traitements semblent réduire les besoins de soins chez les nourrissons.",
+    "rubrique": "recherche",
+    "publie_le": "2026-12-23T15:56:56+00:00",
+    "titres_sources": [
+      "Bronchiolite : un niveau d'hospitalisation au plus bas depuis longtemps, comment les nouveaux traitements protègent les bébés"
+    ]
   }
 ]
