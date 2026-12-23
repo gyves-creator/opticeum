@@ -1,0 +1,33 @@
+{
+  "slug": "tonometrie-domicile-moins-anxiete-confiance-chez-ophtalmologistes",
+  "titre": "Tonométrie à domicile : moins d’anxiété, plus de confiance chez les ophtalmologistes",
+  "chapeau": "Une étude publiée dans le Journal of Glaucoma, menée aux États‑Unis, montre que les dispositifs de tonométrie à domicile réduisent le stress des patients glaucomateux et renforcent la confiance des spécialistes. Les résultats soulignent toutefois des freins liés au coût et à la fiabilité perçue des appareils.",
+  "corps": "## 59 % des ophtalmologistes recommandent la tonométrie à domicile\nSur un échantillon de 157 spécialistes du glaucome, 59 % déclarent prescrire la tonométrie à domicile (HT) principalement aux patients présentant une forme modérée à sévère de la maladie. Selon les réponses, l’information fournie par ces mesures influence les décisions cliniques chez 85 % des prescripteurs et augmente leur assurance dans le suivi thérapeutique de 92 %. Les médecins qui ne recommandent pas l’HT évoquent davantage des doutes sur la précision de l’appareil et le stress potentiel du patient (p<0,01).\n\n## Les patients constatent une baisse d’anxiété et une bonne prise en main\nParmi les 188 patients interrogés, 85 % souffrent d’un glaucome modéré à sévère. La majorité, soit 72 %, juge les dispositifs faciles d’utilisation, et près de la moitié signale une réduction de son anxiété liée à la surveillance de la pression intraoculaire. La tonométrie à domicile consiste à mesurer la pression à l’intérieur de l’œil, indicateur clé du glaucome, grâce à un appareil que le patient peut utiliser chez lui. Malgré ces bénéfices perçus, le coût demeure le principal obstacle, les patients devant souvent financer l’appareil eux‑mêmes même lorsqu’ils disposent d’une couverture d’assurance.\n\n## Obstacles à une adoption plus large\nLes deux enquêtes – l’une diffusée par l’American Glaucoma Society aux ophtalmologistes, l’autre par la plateforme MyEyes aux patients – ont mis en avant des inquiétudes communes : la précision de l’appareil et la capacité du patient à l’utiliser correctement. Ces réserves freinent l’intégration généralisée de la HT dans la pratique quotidienne, même si les retours globaux restent positifs tant du côté des médecins que des patients.\n\nEn conclusion, la tonométrie à domicile apparaît comme un outil apprécié pour alléger l’anxiété des patients glaucomateux et soutenir la confiance des spécialistes, à condition que les questions de coût et de fiabilité soient résolues.",
+  "mots_cles": [
+    "tonométrie à domicile",
+    "glaucome",
+    "anxiété patient",
+    "confiance ophtalmologue",
+    "coût dispositif"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-23T10:26:45+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Handbook_of_Ophthalmology_-_Fig_2.png/1280px-Handbook_of_Ophthalmology_-_Fig_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Author Karl Ernst Theodor Schweigger Translator Porter Farley",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Handbook_of_Ophthalmology_-_Fig_2.png",
+    "legende": "Handbook of Ophthalmology - Fig 2.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Handbook of Ophthalmology - Fig 2.png"
+  },
+  "sources": [
+    {
+      "media": "Medical Dialogues",
+      "titre": "Home Tonometry Reduces Patient Anxiety and Boosts Ophthalmologist Confidence: Study Sheds Light",
+      "url": "https://medicaldialogues.in/ophthalmology/news/home-tonometry-reduces-patient-anxiety-and-boosts-ophthalmologist-confidence-study-sheds-light-184769"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
