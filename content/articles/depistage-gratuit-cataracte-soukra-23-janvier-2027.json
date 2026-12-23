@@ -1,0 +1,32 @@
+{
+  "slug": "depistage-gratuit-cataracte-soukra-23-janvier-2027",
+  "titre": "Dépistage gratuit de la cataracte à La Soukra le 23 janvier 2027",
+  "chapeau": "Le 23 janvier prochain, la maison des jeunes de La Soukra accueillera une séance de dépistage de la cataracte, ouverte aux personnes éligibles aux soins gratuits ou à tarif réduit et aux plus de 60 ans. Les examens permettront de sélectionner les bénéficiaires d’une chirurgie gratuite prévue le 29 mai 2027.",
+  "corps": "## Une matinée de dépistage à La Soukra\nLe samedi 23 janvier 2027, de 9 h à 13 h, la maison des jeunes du quartier La Soukra, dans le gouvernorat de l’Ariana, organisera une journée dédiée au dépistage de la cataracte. L’événement est coordonné par la direction régionale de la santé de l’Ariana en partenariat avec la circonscription sanitaire de La Soukra. Les habitants souhaitant être examinés doivent s’inscrire auprès de leur circonscription sanitaire.\n\n## Qui peut en profiter ?\nLe ministère de la Santé cible en priorité les titulaires d’une carte de soins gratuits ou à tarif réduit ainsi que les personnes âgées de plus de 60 ans. Un ophtalmologue procédera à un examen spécialisé des candidats inscrits afin de déterminer la nécessité d’une intervention chirurgicale.\n\n## Sélection des bénéficiaires et planification des opérations\nLes résultats des examens serviront à établir la liste définitive des patients éligibles. Les chirurgies gratuites seront réalisées le samedi 29 mai 2027, à l’occasion de la troisième Journée nationale de la chirurgie de la cataracte. Cette initiative vise à réduire le nombre de cas de cataracte non traitée dans la région.\n\n## Qu’est‑ce que la cataracte ?\nLa cataracte correspond à l’opacification du cristallin, la lentille transparente de l’œil, et peut entraîner une baisse progressive de la vision. Un dépistage précoce permet de planifier une extraction du cristallin, procédure généralement réalisée sous anesthésie locale et très efficace pour restaurer la vue.\n\nLes personnes présentant une vision floue, des halos lumineux ou une sensibilité accrue à la lumière sont invitées à se rapprocher de leur médecin traitant ou d’un ophtalmologue pour un avis. Le dépistage gratuit constitue une occasion d’évaluer rapidement la santé oculaire et d’accéder à une prise en charge chirurgicale sans frais pour les patients sélectionnés.",
+  "mots_cles": [
+    "cataracte",
+    "dépistage gratuit",
+    "ophtalmologue",
+    "chirurgie oculaire",
+    "Tunisie"
+  ],
+  "rubrique": "prevention",
+  "publie_le": "2026-12-23T17:26:39+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/LaSoukra1Tunisia.JPG/1280px-LaSoukra1Tunisia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Citizen59",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:LaSoukra1Tunisia.JPG",
+    "legende": "La Soukra, Cité Choutrana and Bou Jaafar, Tunis",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Tunisie Numérique",
+      "titre": "La Soukra : dépistage de la cataracte le 23 janvier en vue d’opérations gratuites",
+      "url": "https://www.tunisienumerique.com/soukra-depistage-cataracte-operations-gratuites/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
