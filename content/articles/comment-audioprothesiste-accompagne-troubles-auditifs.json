@@ -1,0 +1,32 @@
+{
+  "slug": "comment-audioprothesiste-accompagne-troubles-auditifs",
+  "titre": "Comment l’audioprothésiste accompagne les troubles auditifs",
+  "chapeau": "En France, la prise en charge d’une perte auditive passe par l’audioprothésiste, qui assure la prescription, l’ajustement et le suivi des prothèses auditives. Le recours à ce professionnel nécessite une référence médicale d’un ORL, d’un orthophoniste, d’un audiologiste ou du médecin traitant.",
+  "corps": "## Le rôle complet de l’audioprothésiste\nL’audioprothésiste intervient à chaque étape du dispositif auditif : il reçoit la référence médicale, réalise un examen complet de l’appareil auditif du patient, propose les modèles de prothèses adaptés à la morphologie de l’oreille et aux besoins fonctionnels, programme les réglages, assure les ajustements ultérieurs et assure l’entretien quotidien. Cette prise en charge vise à restaurer, dans la mesure du possible, la perception sonore et à faciliter le retour à une vie quotidienne normale.\n\n## Situations qui justifient la consultation\nParmi les motifs les plus fréquents, on retrouve la surdité partielle ou totale, l’incapacité à percevoir les sons, la perte auditive d’origine professionnelle liée à une exposition prolongée à des niveaux sonores élevés, ainsi que la surdité subite qui affecte généralement une seule oreille. D’autres pathologies pouvant conduire à une prescription d’appareils auditifs sont la maladie de Ménière (associe vertiges et acouphènes), les otites (inflammation de l’oreille moyenne ou externe), les vertiges, la misophonie (intolérance marquée aux bruits environnants) et la dysphasie, trouble neurologique du langage chez l’enfant.\n\n## Le parcours administratif pour obtenir une prothèse\nAprès obtention d’une référence d’un professionnel de santé (ORL, orthophoniste, audiologiste ou médecin de famille), le patient prend rendez‑vous avec un audioprothésiste. Celui‑ci procède à l’évaluation clinique, sélectionne les appareils correspondant aux critères individuels, puis assure la programmation et le suivi. Le site Index Santé, répertoire santé du Québec, permet de localiser un audioprothésiste proche, bien que les informations fournies ne remplacent pas une consultation médicale.\n\n## Vers qui se tourner en cas de doute\nLorsque les symptômes décrits – perte auditive, acouphènes, vertiges ou difficultés de compréhension – apparaissent, il est recommandé de consulter d’abord le médecin traitant ou un ORL, qui pourra établir la nécessité d’une référence. L’audioprothésiste prendra alors le relais pour l’ajustement de la solution la plus adaptée.",
+  "mots_cles": [
+    "audioprothésiste",
+    "prothèse auditive",
+    "perte auditive",
+    "ménière",
+    "otite"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-23T10:56:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Vitrine_du_centre_d%27audition_Decibel_centre_auditif.jpg/1280px-Vitrine_du_centre_d%27audition_Decibel_centre_auditif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Audioprothésiste",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vitrine_du_centre_d%27audition_Decibel_centre_auditif.jpg",
+    "legende": "audioprothésiste Paris 16",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "indexsante",
+      "titre": "Le rôle de l'audioprothésiste",
+      "url": "https://www.indexsante.ca/chroniques/621/role-audioprothesiste.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
