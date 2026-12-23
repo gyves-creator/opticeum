@@ -1,0 +1,32 @@
+{
+  "slug": "chirurgie-direct-retinopathie-diabetique-casablanca-congres-floretina",
+  "titre": "Chirurgie en direct de rétinopathie diabétique à Casablanca pour le congrès FLORetina",
+  "chapeau": "Le Dr Mohamed Zidi a opéré deux patients atteints de rétinopathie diabétique compliquée dans un bloc de Casablanca, avec une diffusion en temps réel vers le congrès FLORetina ICOOR à Florence. Cette diffusion, suivie par près de deux mille spécialistes de la rétine, constitue la deuxième participation consécutive du Maroc à ce dispositif mondial.",
+  "corps": "## Deux interventions de rétinopathie diabétique retransmises en direct\nDébut décembre, le Dr Mohamed Zidi, ophtalmologiste marocain, a réalisé deux chirurgies de rétinopathie diabétique compliquée dans un bloc opératoire de Casablanca. La rétinopathie diabétique est une complication du diabète qui endommage la rétine et figure parmi les principales causes de cécité chez l’adulte. Les gestes du chirurgien ont été captés en trois dimensions et projetés, sans montage ni coupure, vers le congrès FLORetina ICOOR qui se tenait à Florence du 3 au 6 décembre. Environ deux mille spécialistes de la rétine, répartis sur plusieurs continents, ont suivi chaque étape de l’opération en temps réel.\n\n## Un rôle scientifique en plus de la pratique chirurgicale\nEn parallèle de la démonstration opératoire, le Dr Zidi a participé à la partie scientifique du congrès. Invité par le Pr Stanislao Rizzo, il a présenté une étude pilote portant sur l’usage du méthotrexate comme traitement adjuvant destiné à réduire les récidives de décollement de rétine après chirurgie vitréo‑rétinienne. Il a indiqué que cette étude représente, à son avis, la plus grande série mondiale dans cette indication et qu’elle sera soumise à publication internationale. La session a été modérée par un panel international incluant le Pr Donald D’Amico (États‑Unis), Steve Charles (États‑Unis) et Claus Eckardt (Allemagne).\n\n## Le Maroc, seul pays africain présent parmi onze centres\nPour l’édition 2026 du FLORetina ICOOR, les organisateurs ont prévu des chirurgies en direct depuis onze centres répartis sur quatre continents. Le Maroc était le seul représentant du continent africain et, avec le Koweït, l’un des deux pays arabes. La participation du Dr Zidi marque la deuxième année consécutive d’une invitation du chirurgien marocain, ce qui, selon ses propos, confirme la reconnaissance internationale de l’ophtalmologie marocaine et de son savoir‑faire technologique.\n\n## Un outil de formation apprécié des chirurgiens\nLes organisateurs soulignent que la diffusion en direct, sans montage, montre les difficultés et les imprévus rencontrés en salle d’opération, ce qui en fait un support de formation très recherché. Les spécialistes présents ont pu poser des questions au chirurgien pendant l’acte, enrichissant ainsi l’échange entre praticiens de différents pays.\n\nLes professionnels intéressés par les avancées en chirurgie vitréo‑rétinienne peuvent se référer aux comptes‑rendus du congrès FLORetina ICOOR ou contacter un centre spécialisé en rétine pour obtenir davantage d’informations.",
+  "mots_cles": [
+    "rétinopathie diabétique",
+    "chirurgie en direct",
+    "FLORetina ICOOR",
+    "Mohamed Zidi",
+    "ophtalmologie marocaine"
+  ],
+  "rubrique": "maladies-yeux",
+  "publie_le": "2026-12-23T06:26:43+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Casablanca_mix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Spooky789uio",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Casablanca_mix.jpg",
+    "legende": "Casablanca City",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Le360",
+      "titre": "Un chirurgien marocain réalise une rétinopathie en direct depuis Casablanca pour le congrès mondial de Florence",
+      "url": "https://fr.le360.ma/societe/un-chirurgien-marocain-realise-une-retinopathie-en-direct-depuis-casablanca-pour-le-congres-mondial_KO6EOA6ZNVGPJGMLXK3KWQTLS4/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
