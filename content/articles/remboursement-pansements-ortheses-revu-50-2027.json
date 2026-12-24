@@ -1,0 +1,33 @@
+{
+  "slug": "remboursement-pansements-ortheses-revu-50-2027",
+  "titre": "Remboursement des pansements et orthèses revu à 50 % dès 2027",
+  "chapeau": "À compter du 1er janvier 2027, la Sécurité sociale ne prendra plus en charge que la moitié du tarif de référence des pansements, orthèses et appareils loués pour le domicile. Le ticket modérateur passe de 40 à 50 % du prix de base, les complémentaires santé restant le principal relais du reste à charge.",
+  "corps": "## Nouveau taux de remboursement à 50 %\nUn arrêté publié le 18 décembre 2026, relayé sur le site Ameli.fr le 21 décembre, fixe le partage du coût des dispositifs médicaux à 50 % du tarif de référence à partir du vendredi 1 janvier 2027. Jusqu’au 31 décembre 2026, la Sécurité sociale couvrait 60 % de ce tarif. Le calcul s’appuie sur le prix fixé par l’Assurance maladie, et non sur le montant affiché en magasin : pour un produit dont la base est de 100 €, la part publique passe de 60 € à 50 €, le « ticket modérateur » restant à la charge du patient.\n\n## Rôle de la complémentaire santé\nLe solde du ticket modérateur, soit 50 €, peut être pris en charge en partie ou en totalité par la mutuelle. Les contrats dits « responsables » imposent à la complémentaire de couvrir cette différence. En l’absence de complémentaire, le patient règle la totalité du ticket modérateur, soit 50 € dans l’exemple ci‑dessus. Si le prix de vente dépasse le tarif de référence, la différence constitue un dépassement que seule une garantie prévue au contrat peut absorber.\n\n## Exceptions et cas particuliers\nCertaines catégories conservent des modalités spécifiques :\n- Les patients en affection de longue durée (ALD) continuent de bénéficier d’une prise en charge totale pour le matériel lié à leur pathologie.\n- Les bénéficiaires de la Complémentaire santé solidaire ou de l’aide médicale de l’État ne voient pas leur reste à charge augmenter.\n- Les équipements du panier « 100 % Santé », les véhicules adaptés aux personnes handicapées et les prothèses faciales, oculaires ou orthoprothèses restent intégralement remboursés.\n- En Alsace‑Moselle, la répartition passe à 20 % pour l’assuré et 80 % pour la Sécurité sociale ; pour les clercs et employés de notaires, le partage est de 25 %/75 %.\n- Les protections périodiques réutilisables conservent une participation de l’assuré à 40 %.\n- En optique, les lunettes livrées avant le 31 décembre 2026 restent soumises à l’ancien taux ; celles retirées en janvier sont facturées au nouveau taux.\n- Pour les aides auditives, le devis signé avant la fin de l’année garde les conditions de 2026 ; un devis signé en 2027 entraîne l’application du nouveau taux, avec possibilité de délivrer un second devis si le premier précède la publication du nouveau taux.\n\nLes locations d’appareils suivent une logique différente : chaque période facturée (semaine, mois ou trimestre) est rattachée à son premier jour. Une période ouverte le 15 décembre et clôturée en janvier reste donc au taux de 2026, tandis que la période suivante est soumise au nouveau partage.\n\nEn cas de doute sur le calcul du remboursement ou sur les garanties de votre contrat, il est recommandé de contacter votre mutuelle ou votre conseiller en assurance santé.",
+  "mots_cles": [
+    "remboursement",
+    "orthèses",
+    "sécurité sociale",
+    "ticket modérateur",
+    "complémentaire santé"
+  ],
+  "rubrique": "soins",
+  "publie_le": "2026-12-24T17:26:40+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Caisse_Nationale_de_S%C3%A9curit%C3%A9_Sociale_du_Togo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Baname LARE",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Caisse_Nationale_de_S%C3%A9curit%C3%A9_Sociale_du_Togo.jpg",
+    "legende": "établissement droit privé du Togo",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Caisse Nationale de Sécurité Sociale du Togo.jpg"
+  },
+  "sources": [
+    {
+      "media": "Stéphane Larue",
+      "titre": "Pansements et orthèses : remboursement abaissé à 50 % au 1er janvier 2027",
+      "url": "https://stephanelarue.com/pansements-et-ortheses-remboursement-abaisse-a-50-au-1er-janvier-2027/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
