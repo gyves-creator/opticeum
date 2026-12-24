@@ -1,0 +1,33 @@
+{
+  "slug": "bronchiolite-hospitalisations-bas-niveau-grace-nouvelles-protections",
+  "titre": "Bronchiolite : hospitalisations à leur plus bas niveau grâce aux nouvelles protections RSV",
+  "chapeau": "Cet hiver, les admissions pour bronchiolite chez les moins de un an sont nettement inférieures à celles des deux dernières années dans les Pays de la Loire. Les stratégies de prévention du virus respiratoire syncytial (VRS) semblent jouer un rôle majeur.",
+  "corps": "## Des hospitalisations de bronchiolite historiquement basses\nSelon le bulletin de Santé publique France du 17 décembre, le nombre de recours aux soins pour la bronchiolite chez les enfants de moins d’un an est inférieur à celui observé aux mêmes dates en 2024 et 2025. La région des Pays de la Loire, en phase pré‑épidémique depuis mi‑novembre, enregistre ainsi le niveau d’hospitalisation le plus bas depuis plusieurs saisons hivernales.\n\n## Deux approches de prévention du VRS\nLes autorités sanitaires ont mis en œuvre deux mesures destinées à protéger les nouveau‑nés du VRS, principal responsable de la bronchiolite. La première consiste à vacciner la mère au cours du huitième mois de grossesse, afin que les anticorps traversent le placenta. La seconde, appelée immunisation passive, administre directement au nourrisson un anticorps monoclonal commercialisé sous le nom de Beyfortus dès les premiers jours de vie à la maternité. « Ce n'est pas un vaccin pour le bébé, c'est une immunisation passive », rappelle la gynécologue‑obstétricienne Anne‑Charlotte Bouhours.\n\n## Étude comparative et avis d’expert\nUne étude observationnelle française publiée en décembre 2025 dans la revue JAMA, portant sur plus de 42 000 nourrissons, a comparé l’efficacité de ces deux stratégies. Les résultats montrent que l’immunisation directe par Beyfortus est associée à une réduction de 26 % du risque d’hospitalisation liée au VRS par rapport à la vaccination maternelle, et à une diminution de 42 % du risque d’admission en réanimation ou en soins intensifs. « Ce que je recommande à mes patients, c'est l'immunisation du bébé », indique la même praticienne, tout en soulignant l’intérêt de chaque option.\n\nLes parents souhaitant protéger leur enfant contre la bronchiolite sont invités à en discuter avec leur médecin traitant, leur sage‑femme ou le service de maternité afin d’évaluer la stratégie la plus adaptée à leur situation.",
+  "mots_cles": [
+    "bronchiolite",
+    "VRS",
+    "Beyfortus",
+    "vaccination maternelle",
+    "hospitalisation"
+  ],
+  "rubrique": "recherche",
+  "publie_le": "2026-12-24T12:23:55+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Ophthalmology_Rotation.jpg/1280px-Ophthalmology_Rotation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Hodge120",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ophthalmology_Rotation.jpg",
+    "legende": "This is an image with the theme \" Health and Wellness in Africa \" from:",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Ophthalmology Rotation.jpg"
+  },
+  "sources": [
+    {
+      "media": "france3-regions.franceinfo",
+      "titre": "Bronchiolite : un niveau d'hospitalisation au plus bas depuis longtemps, comment les nouveaux traitements protègent les bébés",
+      "url": "https://france3-regions.franceinfo.fr/pays-de-la-loire/loire-atlantique/nantes/bronchiolite-un-niveau-d-hospitalisation-au-plus-bas-depuis-longtemps-comment-les-nouveaux-traitements-protegent-les-bebes-3470510.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
