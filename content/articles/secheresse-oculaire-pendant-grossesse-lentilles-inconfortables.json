@@ -1,0 +1,33 @@
+{
+  "slug": "secheresse-oculaire-pendant-grossesse-lentilles-inconfortables",
+  "titre": "Sécheresse oculaire pendant la grossesse, lentilles inconfortables",
+  "chapeau": "Les fluctuations hormonales de la grossesse peuvent rendre le film lacrymal instable, provoquant une sensation de grain de sable avec les lentilles de contact. Les ophtalmologistes recommandent de limiter le temps de port, d'alterner avec des lunettes et d'éviter de dormir avec les lentilles, surtout lors de l'accouchement.",
+  "corps": "## Sécheresse du film lacrymal liée aux hormones\nPendant la grossesse, les variations hormonales affectent la composition du film lacrymal, cette fine couche de larmes qui protège la surface de l’œil. Les glandes de Meibomius, situées sur les bords des paupières, sécrètent une couche lipidique qui limite l’évaporation des larmes. Leur fonctionnement peut être perturbé, rendant le film moins stable et favorisant la sécheresse oculaire.\n\n## Impact sur le port des lentilles de contact\nLes femmes enceintes qui portent habituellement leurs lentilles du matin au soir peuvent ressentir, après quelques heures, une gêne décrite comme « un grain de sable » ou une sensation que la lentille colle à l’œil. Le Dr Romain Nicolau, chirurgien ophtalmologiste, précise que ce phénomène est généralement transitoire.\n\n## Recommandations pratiques\nIl est conseillé de réduire la durée quotidienne de port des lentilles et d’alterner avec des lunettes. En cas de gêne persistante, la consultation d’un ophtalmologiste est recommandée. Le port de lentilles pendant le travail ou l’accouchement n’est pas recommandé, car le sommeil involontaire avec les lentilles augmente le risque d’infection oculaire grave. Le Dr Nicolau rappelle que « l'accouchement peut durer très longtemps, vous pouvez avoir des épisodes où vous allez dormir ».\n\n## Astuce pour la première rencontre avec le nouveau‑né\nLes personnes myopes voient généralement mieux de près que de loin, ce qui facilite la reconnaissance du bébé dès la naissance. Garder une paire de lunettes à portée de main permet de profiter pleinement de ces moments.",
+  "mots_cles": [
+    "sécheresse oculaire",
+    "grossesse",
+    "lentilles de contact",
+    "film lacrymal",
+    "glandes de Meibomius"
+  ],
+  "rubrique": "maladies-yeux",
+  "publie_le": "2026-12-24T06:26:51+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Ophthalmological_Checking_Up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Mahmoud Amer",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ophthalmological_Checking_Up.jpg",
+    "legende": "This is an image with the theme \" Health and Wellness in Africa \" from:",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Ophthalmological Checking Up.jpg"
+  },
+  "sources": [
+    {
+      "media": "Magicmaman",
+      "titre": "D'où vient cette sensation de grain de sable dans les yeux pendant la grossesse ?",
+      "url": "https://www.magicmaman.com/d-ou-vient-cette-sensation-de-grain-de-sable-dans-les-yeux-pendant-la-grossesse,3788757.asp"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
