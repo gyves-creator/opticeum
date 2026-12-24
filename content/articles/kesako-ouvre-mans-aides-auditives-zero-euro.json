@@ -1,0 +1,33 @@
+{
+  "slug": "kesako-ouvre-mans-aides-auditives-zero-euro",
+  "titre": "Kesako ouvre à Le Mans des aides auditives à zéro euro",
+  "chapeau": "Une nouvelle enseigne spécialisée dans l’audition s’installe au centre‑ville du Mans et propose des appareils auditifs sans frais initiaux. Le concept repose sur la prise en charge intégrale via le dispositif 100 % santé et sur le recyclage des appareils usagés.",
+  "corps": "## Des aides auditives à zéro euro grâce à la prise en charge 100 % santé\nLe magasin **Kesako** ouvrira ses portes le 5 janvier 2027 dans le centre‑ville du Mans. Selon les informations communiquées, les appareils auditifs proposés sont couverts à 100 % par la Sécurité sociale et les complémentaires santé, dès lors que le client souscrit à une offre « 100 % santé ». Aucun acompte n’est donc demandé, le prix affiché étant de **0 €**. Le site internet de la franchise précise que cette offre s’applique aux modèles présentés dans le magasin, qui incluent également des protections anti‑bruit, des piles, des kits d’entretien, des boîtiers TV et des microphones déportés.\n\n## Une franchise qui mise sur la transparence et le recyclage\nFondée par **Brieuc Villette** et **Oscar Benoît**, deux entrepreneurs issus du tertiaire et de l’ingénierie, la chaîne Kesako a ouvert son premier point de vente dans le 15ᵉ arrondissement de Paris en avril 2025, puis une deuxième boutique à Lyon en octobre 2026. Le duo décrit son approche comme « Ouvrir en pleine période des fêtes n’aurait pas été judicieux », soulignant le choix d’un lancement après les fêtes. Les fondateurs insistent sur un accompagnement « humain » et un décor « qui change des codes médicaux ». Ils encouragent également les clients à déposer leurs appareils auditifs inutilisés en magasin : ceux‑ci sont reconditionnés puis remis à l’association **AuditionSolidarité**, qui les distribue aux personnes dans le besoin.\n\nLe magasin du Mans bénéficie d’un emplacement « idéal », plus spacieux, situé à l’intersection d’un quartier résidentiel et d’une rue commerçante, avec une bonne desserte ferroviaire facilitant les déplacements entre les différents points de vente. Cette stratégie d’implantation vise à renforcer l’autonomie des seniors et des personnes en situation de handicap auditif.\n\nPour toute question sur l’éligibilité à la prise en charge ou pour l’essai d’un appareil, il est recommandé de prendre rendez‑vous avec un audioprothésiste ou son médecin traitant.",
+  "mots_cles": [
+    "aides auditives",
+    "100 % santé",
+    "recyclage",
+    "Kesako",
+    "Mans"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-24T14:26:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Hearing_aid_20080620.jpg/1280px-Hearing_aid_20080620.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jonas Bergsten",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Hearing_aid_20080620.jpg",
+    "legende": "Hearing aid, photo taken in Sweden",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Hearing aid 20080620.jpg"
+  },
+  "sources": [
+    {
+      "media": "Actu.fr",
+      "titre": "Il propose des aides auditives à zéro euro : quel est ce nouveau commerce qui va ouvrir au Mans ?",
+      "url": "https://actu.fr/pays-de-la-loire/le-mans_72181/il-propose-des-aides-auditives-a-zero-euro-quel-est-ce-nouveau-commerce-qui-va-ouvrir-au-mans_65219700.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
