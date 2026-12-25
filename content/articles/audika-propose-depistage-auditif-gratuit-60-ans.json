@@ -1,0 +1,32 @@
+{
+  "slug": "audika-propose-depistage-auditif-gratuit-60-ans",
+  "titre": "Audika propose un dépistage auditif gratuit dès 60 ans",
+  "chapeau": "Face à une perte d’audition souvent silencieuse, Audika met à disposition un bilan gratuit sans engagement. Le test, d’une trentaine de minutes, permet de détecter les premiers signes et d’orienter vers un ORL si besoin.",
+  "corps": "## Des signaux du quotidien qui peuvent masquer une perte auditive\nL’augmentation progressive du volume de la télévision, les difficultés à suivre une conversation dans un restaurant ou les demandes répétées de vos proches sont des indices fréquents d’une baisse d’audition. Selon Victor Saas, audioprothésiste chez Audika, « le premier problème, c’est que la baisse est souvent très progressive ». Le cerveau compense rapidement, ce qui rend le problème difficile à percevoir.\n\n## Un bilan gratuit et complet dans les centres Audika\nAudika propose un dépistage auditif gratuit et sans engagement, réalisé dans des cabines équipées de technologies de pointe. Le protocole, exclusif à la chaîne, dure généralement entre 30 et 45 minutes. Après un échange sur les habitudes de vie et les éventuels inconforts, un examen visuel des oreilles est suivi de plusieurs tests indolores.\n\n## Trois axes d’évaluation de l’audition\nLe dispositif d’audition mesure d’abord la capacité à percevoir les sons, tant dans les fréquences graves que aiguës. Il examine ensuite la sensibilité sonore, qui peut être altérée même en cas de perte légère. Enfin, il teste la compréhension de la parole, d’abord dans le calme, puis en présence de bruit, un aspect souvent négligé par les tests classiques. Les résultats sont présentés sous forme d’audiogramme, un graphique qui visualise les seuils auditifs.\n\n## Vers une prise en charge adaptée\nLorsque le bilan suggère une perte nécessitant une prise en charge, l’équipe Audika oriente le patient vers un médecin ORL (oto‑rhinolaryngologiste) pour un diagnostic médical et, le cas échéant, une prescription d’appareillage. L’audioprothésiste propose alors un essai gratuit d’aides auditives pendant un mois. Victor Saas recommande un premier dépistage autour de 60 ans, voire plus tôt si des gênes apparaissent. En l’absence de problème, un contrôle tous les deux ans est suggéré. Un test auditif en ligne est également disponible pour obtenir une première indication.\n\nPour toute difficulté d’audition persistante, il est conseillé de consulter un ORL afin d’obtenir un avis médical complet.",
+  "mots_cles": [
+    "audition",
+    "dépistage",
+    "Audika",
+    "perte auditive",
+    "ORL"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-25T06:26:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Rue_Patenotre_%C3%A0_Rambouillet_le_28_mai_2017_-_08.jpg/1280px-Rue_Patenotre_%C3%A0_Rambouillet_le_28_mai_2017_-_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Lionel Allorge",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rue_Patenotre_%C3%A0_Rambouillet_le_28_mai_2017_-_08.jpg",
+    "legende": "Raymond Patenôtre street in Rambouillet , France .",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "La Dépêche",
+      "titre": "Audition : le bon réflexe, c'est le dépistage",
+      "url": "https://www.ladepeche.fr/2026/12/24/audition-le-bon-reflexe-cest-le-depistage-13718915.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
