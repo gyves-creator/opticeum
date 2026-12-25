@@ -1,0 +1,33 @@
+{
+  "slug": "dispositif-prima-implant-retinien-obtient-autorisation-europe",
+  "titre": "Le dispositif PRIMA, implant rétinien, obtient l’autorisation en Europe",
+  "chapeau": "Un petit implant appelé PRIMA, équipé de minuscules panneaux solaires, a reçu le feu vert en Europe pour traiter la dégénérescence maculaire liée à l’âge. Le système, couplé à des lunettes connectées, vise à restituer une partie de la vision perdue, au-delà des médicaments qui ne font que ralentir la maladie.",
+  "corps": "## Approbation européenne du dispositif PRIMA\nLe 2026, l’implant rétinien PRIMA a été autorisé pour une utilisation clinique en Europe. Conçu par Science Corporation, il s’adresse aux patients atteints de dégénérescence maculaire (DMLA), une pathologie où la zone centrale de la rétine, la macula, est endommagée, entraînant la perte de la vision des détails fins. L’autorisation européenne intervient alors que la Food and Drug Administration (FDA) américaine a déjà validé, en 2023, deux médicaments capables de ralentir la progression de la DMLA, mais qui ne permettent pas de récupérer la vision déjà perdue.\n\n## Un « soleil » miniature sous la rétine\nLe cœur du dispositif est une puce de deux millimètres de diamètre, implantée sous la rétine. Elle comporte 378 pixels photosensibles qui fonctionnent comme de minuscules panneaux solaires, transformant la lumière en impulsions électriques. Un système de lunettes équipé d’une caméra capte les images, les traite et les projette sur la puce via une lumière infrarouge. La puce stimule alors les neurones rétiniens restants, qui transmettent les signaux au nerf optique et, finalement, au cerveau.\n\n## Premiers résultats cliniques\nUne étude clinique publiée en 2025 dans le *New England Journal of Medicine* a évalué le dispositif chez des patients atteints de DMLA avancée. Les participants ont signalé une amélioration de la capacité à reconnaître des visages et à lire des lettres de grande taille, indiquant que le système pouvait restaurer une fonction visuelle même après la mort des photorécepteurs. Les auteurs de l’étude soulignent que, contrairement aux traitements existants qui ne font que freiner la détérioration, PRIMA offre une forme de récupération fonctionnelle.\n\nScience Corporation poursuit actuellement les démarches auprès de la FDA pour obtenir une autorisation aux États‑Unis. Si l’approbation américaine est obtenue, le dispositif pourrait élargir les options thérapeutiques pour les patients américains, qui disposent aujourd’hui uniquement de médicaments ralentissant la progression de la maladie.\n\nLes patients intéressés par le dispositif PRIMA sont invités à consulter un ophtalmologiste spécialisé en rétine afin d’évaluer leur éligibilité et de connaître les modalités d’accès au traitement dans leur pays.",
+  "mots_cles": [
+    "implant rétinien",
+    "dégénérescence maculaire",
+    "vision restaurée",
+    "Europe",
+    "Science Corporation"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-25T17:26:42+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Retina_font_sample.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Klever",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Retina_font_sample.jpg",
+    "legende": "voorbeeld van het lettertype \"Retina\"",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Retina font sample.jpg"
+  },
+  "sources": [
+    {
+      "media": "Yahoo",
+      "titre": "A tiny solar panel in the eye can restore sight after vision loss",
+      "url": "https://www.yahoo.com/news/science/articles/tiny-solar-panel-eye-restore-110000001.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
