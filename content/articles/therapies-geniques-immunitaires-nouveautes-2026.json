@@ -1,0 +1,32 @@
+{
+  "slug": "therapies-geniques-immunitaires-nouveautes-2026",
+  "titre": "Thérapies géniques et immunitaires : nouveautés 2026",
+  "chapeau": "Une thérapie génique contre la surdité héréditaire a reçu l'approbation américaine, tandis que des vaccins à ARNm et des traitements CAR‑T progressent contre le mélanome et le cancer gastrique. En Chine, un dispositif cérébral a permis à des tétraplégiques de retrouver la capacité de saisir des objets.",
+  "corps": "## Thérapie génique OTOF pour la surdité héréditaire\nLa première thérapie génique destinée à la surdité congénitale a été autorisée aux États-Unis en avril 2026. Elle repose sur l’introduction d’une copie fonctionnelle du gène *OTOF* dans l’oreille interne, afin de rétablir la communication entre les cellules auditives et le nerf auditif. Dans une étude de 20 participants âgés de 10 mois à 16 ans, 80 % ont déclaré une amélioration utile de l’audition après 24 semaines, et 42 % ont retrouvé une audition normale avec un suivi plus long. Le traitement est proposé gratuitement par Regeneron aux patients américains remplissant les critères génétiques (deux copies du gène défectueux) et n’ayant pas déjà reçu d’implant cochléaire. En Europe, aucune autorisation n’est encore en vigueur.\n\n## Vaccin à ARNm contre le mélanome\nModerna et Merck ont présenté les résultats d’un essai de phase 3 d’un vaccin à ARNm personnalisé contre le mélanome. Selon les données d’octobre, le vaccin a réduit de 42 % le risque de rechute ou de décès comparé à l’immunothérapie standard. Aucun vaccin anticancéreux à ARNm n’avait auparavant atteint cette étape de validation. Les informations publiées ne précisent pas le nombre exact de participants ni la date d’autorisation éventuelle.\n\n## CAR‑T pour tumeur solide gastrique en Chine\nEn juin 2026, la Chine a approuvé la première thérapie CAR‑T destinée à une tumeur solide, spécifiquement un cancer de l’estomac à stade avancé. Cette approche consiste à reprogrammer les cellules immunitaires du patient pour cibler les cellules tumorales. L’étude a montré une augmentation de la survie médiane, passant de 5,5 à 7,9 mois, soit un gain d’environ dix semaines.\n\n## Dispositif cérébral NEO pour tétraplégiques\nUn dispositif neuro‑technologique commercialisé sous le nom de NEO a été lancé en mars 2026 en Chine. Le système capte l’intention de mouvement de la main via une puce cérébrale et la transmet à un gant robotisé qui saisit l’objet. Sur les 32 personnes tétraplégiques ayant testé le dispositif, toutes ont retrouvé la capacité de saisir un objet.\n\nCes avancées illustrent la diversification des approches thérapeutiques, allant de la correction génétique à la stimulation immunitaire et aux interfaces cerveau‑machine, tout en soulignant les disparités géographiques dans l’accès aux nouvelles technologies. Les patients concernés sont invités à se rapprocher de leurs spécialistes (ophtalmologistes, ORL, oncologues, neurologues) pour évaluer leur éligibilité aux traitements disponibles.",
+  "mots_cles": [
+    "thérapie génique",
+    "surdité",
+    "vaccin mélanome",
+    "CAR‑T",
+    "neurotechnologie"
+  ],
+  "rubrique": "recherche",
+  "publie_le": "2026-12-25T13:26:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/New_Eastview_office_bldg_jeh.jpg/1280px-New_Eastview_office_bldg_jeh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jim.henderson",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:New_Eastview_office_bldg_jeh.jpg",
+    "legende": "Looking north at office building nearing completion on a sunny afternoon.",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Futur proche",
+      "titre": "La médecine en 2026 : des enfants sourds entendants, un vaccin sur mesure et la Terre se couchant sur la Lune",
+      "url": "https://fr.futuroprossimo.it/2026/12/medicina-nel-2026-traguardi/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
