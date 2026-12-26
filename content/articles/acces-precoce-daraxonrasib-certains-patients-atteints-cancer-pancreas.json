@@ -1,0 +1,33 @@
+{
+  "slug": "acces-precoce-daraxonrasib-certains-patients-atteints-cancer-pancreas",
+  "titre": "Accès précoce au daraxonrasib pour certains patients atteints de cancer du pancréas dès 2027",
+  "chapeau": "Le président Emmanuel Macron a annoncé un engagement du laboratoire Revolution Medicines pour accélérer la mise à disposition du daraxonrasib en France. Si l’évaluation de la Haute Autorité de santé (HAS) est favorable, les premiers patients pourraient le recevoir en janvier 2027.",
+  "corps": "Le 24 décembre 2026, Emmanuel Macron a déclaré avoir obtenu l’accord du laboratoire américain Revolution Medicines afin de hâter l’arrivée du daraxonrasib, commercialisé sous le nom de Rasonque, chez les patients français. Ce médicament, autorisé au niveau européen depuis le 16 novembre 2026, a déjà été intégré aux systèmes de santé d’Allemagne et d’Autriche. En France, il reste toutefois en attente d’une prise en charge par l’Assurance maladie.\n\n## Accélération du dispositif d’accès précoce\n\nLa Haute Autorité de santé (HAS), autorité publique chargée d’évaluer l’intérêt médical des médicaments, a appelé le laboratoire à solliciter la procédure d’accès précoce. Cette voie permet, sous conditions, de mettre à disposition un traitement innovant avant la finalisation des négociations tarifaires et de remboursement. La HAS a accepté d’avancer son évaluation au 30 décembre 2026, comme indiqué par la ministre de la Santé. Une décision favorable pourrait déboucher sur une distribution du daraxonrasib dès les premières semaines de janvier 2027, sans garantie de date précise.\n\n## Critères d’éligibilité du daraxonrasib\n\nL’autorisation européenne restreint l’usage du daraxonrasib à une sous‑population de patients. Le traitement est destiné aux personnes présentant une maladie avancée qui ont déjà reçu au moins un traitement systémique. Les patients dont la tumeur est localisée ou qui n’ont jamais bénéficié d’une chimiothérapie ne sont pas éligibles à ce jour.\n\n## Réaction des patients et démarches à suivre\n\nLe cas de Valérie Paecht, 65 ans, du Var, illustre la mobilisation des patients. Après avoir déposé une plainte pour « non‑assistance à personne en péril », elle a rejoint un rassemblement devant la préfecture de Toulon, soulignant l’urgence ressentie. Les patients concernés sont invités à se rapprocher de leur oncologue ou de leur centre de cancérologie pour vérifier leur admissibilité au dispositif d’accès précoce dès que la HAS rendra sa décision. En cas de doute, le médecin traitant reste le premier interlocuteur.\n\nCette initiative montre comment les procédures d’accès accéléré peuvent réduire l’attente entre l’autorisation européenne d’un médicament et son accès effectif aux patients, notamment dans le domaine du cancer du pancréas, dont le pronostic reste sombre sans options thérapeutiques innovantes.",
+  "mots_cles": [
+    "cancer du pancréas",
+    "daraxonrasib",
+    "accès précoce",
+    "HAS",
+    "traitement innovant"
+  ],
+  "rubrique": "recherche",
+  "publie_le": "2026-12-26T18:56:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Shenzhenshi.jpg/1280px-Shenzhenshi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Hawyih",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Shenzhenshi.jpg",
+    "legende": "深圳市，远处为大海",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Shenzhenshi.jpg"
+  },
+  "sources": [
+    {
+      "media": "E-Santé",
+      "titre": "Cancer du pancréas : qui pourrait bénéficier dès janvier 2027 de ce nouveau traitement qui a presque doublé la survie des patients ?",
+      "url": "https://www.e-sante.fr/cancer-du-pancreas-qui-pourrait-beneficier-des-janvier-2027-de-ce-nouveau-traitement-qui-a-presque-double-la-survie-des-patients/actualite/615203"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
