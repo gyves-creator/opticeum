@@ -1,0 +1,32 @@
+{
+  "slug": "consensus-francais-bloc-ganglionnaire-stellaire-acouphenes",
+  "titre": "Consensus français sur le bloc ganglionnaire stellaire pour les acouphènes",
+  "chapeau": "Un groupe d’experts ENTs et d’anesthésistes a publié un consensus définissant quand et comment réaliser le bloc ganglionnaire stellaire (SGB) chez les patients souffrant d’acouphènes. Le document précise les critères de sélection, le protocole d’injection et les modalités de suivi.",
+  "corps": "## Un cadre partagé pour le SGB chez les patients acouphéniques\nLe consensus, fruit de réunions d’experts et d’une revue de la littérature, cible spécifiquement les acouphènes associés à une hyperactivité du système sympathique. Selon les estimations mondiales, environ 740 millions d’adultes ont déjà éprouvé des acouphènes, et plus de 120 millions en sont fortement perturbés, souvent avec troubles du sommeil, détresse émotionnelle et déséquilibre autonome.\n\n## Sélection des patients et évaluation préalable\nLe panel recommande de mesurer la variabilité de la fréquence cardiaque (VFC) avant toute injection. Un rapport basse fréquence / haute fréquence supérieur à 2,0 indique une dominance sympathique et justifie le SGB. Les patients présentant des acouphènes de gravité modérée à sévère, associés à insomnie, anxiété ou à la ménopause, sont considérés comme les plus susceptibles de bénéficier de la procédure.\n\n## Protocole d’injection standardisé\nChaque séance doit être réalisée sous guidage échographique en temps réel, jamais à l’aveugle. Le produit utilisé est de la lidocaïne à 0,5 %–1,0 %, administrée en volume d’environ 5 ml chez l’adulte et 3 ml chez l’adolescent. Les injections bilatérales le même jour sont déconseillées. Le traitement de base comprend quatre à cinq séances ; il faut interrompre la prise en charge si aucune amélioration n’est observée après cinq séances, avec un plafond de quinze séances par mois.\n\n## Suivi, contre‑indications et intégration thérapeutique\nLe consensus liste les contre‑indications absolues et relatives, rappelle la nécessité de surveiller les complications et impose une observation d’au moins trente minutes après chaque injection. Le SGB est présenté comme un complément à la thérapie cognitivo‑comportementale, aux thérapies sonores et aux traitements médicamenteux, et non comme un substitut. Les auteurs appellent à une formation renforcée, à un contrôle de qualité et à un reporting systématique des événements indésirables.\n\nLes patients qui reconnaissent une aggravation de leurs acouphènes, des troubles du sommeil ou une anxiété accrue sont invités à consulter leur oto‑rhino‑laryngologiste ou un anesthésiste spécialisé pour discuter de l’éligibilité au SGB.",
+  "mots_cles": [
+    "acouphènes",
+    "bloc ganglionnaire stellaire",
+    "hyperactivité sympathique",
+    "traitement"
+  ],
+  "rubrique": "acouphenes-bruit",
+  "publie_le": "2026-12-26T10:26:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/3M_EARPLUGS_YELLOW.jpg/1280px-3M_EARPLUGS_YELLOW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Dinkun Chen",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:3M_EARPLUGS_YELLOW.jpg",
+    "legende": "3M EARPLUGS YELLOW",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:3M EARPLUGS YELLOW.jpg"
+  },
+  "sources": [
+    {
+      "media": "ma-clinique",
+      "titre": "Le consensus propose des conseils sur le bloc ganglionnaire stellaire pour le traitement des acouphènes",
+      "url": "https://ma-clinique.fr/le-consensus-propose-des-conseils-sur-le-bloc-ganglionnaire-stellaire-pour-le-traitement-des-acouphenes"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
