@@ -1,0 +1,33 @@
+{
+  "slug": "therapie-genique-otof-enfants-nes-sourds-entendent-premiere-fois",
+  "titre": "Thérapie génique OTOF : des enfants nés sourds entendent pour la première fois",
+  "chapeau": "Une étude publiée le 7 décembre 2026 décrit une nouvelle approche de thérapie génique ciblant le gène OTOF, responsable d’une forme congénitale de surdité profonde. Les premiers résultats cliniques montrent que la majorité des enfants traités retrouvent une capacité auditive sans appareil auditif.",
+  "corps": "## Ciblage précis du gène OTOF\nL’étude présentée dans *Nature Medicine* détaille une technique qui introduit une version fonctionnelle du gène OTOF directement dans les cellules ciliées internes de l’oreille. Le gène OTOF code l’otoferline, protéine essentielle à la transmission du son entre les cellules de l’oreille interne et le nerf auditif. En cas d’anomalie, la transmission est bloquée alors même que la structure de l’oreille reste intacte. La nouveauté réside dans l’utilisation de vecteurs viraux modifiés, administrés en quantité réduite, pour atteindre plus spécifiquement les cellules ciblées.\n\n## Premiers résultats cliniques prometteurs\nDans un essai antérieur publié dans le *New England Journal of Medicine*, neuf enfants sur douze ont atteint le critère principal d’amélioration auditive après vingt‑quatre semaines de suivi. Six d’entre eux ont pu percevoir une voix douce sans aucun dispositif d’assistance, et trois ont retrouvé une sensibilité auditive moyenne comparable à celle d’une personne entendante. Ces données confirment le potentiel de la thérapie génique pour restaurer une audition naturelle chez les patients atteints de surdité liée à OTOF.\n\n## Autorisation américaine et perspectives\nLe 23 avril 2026, les autorités sanitaires des États‑Unis ont autorisé la première thérapie génique destinée aux personnes présentant une surdité sévère à profonde due au gène OTOF. Commercialisée sous le nom d’**Otarmeni**, elle représente une avancée majeure dans la prise en charge de cette forme particulière de surdité congénitale. Les chercheurs poursuivent leurs travaux afin d’optimiser les modalités d’administration et d’évaluer la durée des bénéfices obtenus.\n\n## Ce que cela implique pour les familles\nCette innovation ne s’applique pas à toutes les formes de perte auditive, qui peuvent résulter d’autres mutations génétiques ou de lésions irréversibles de l’oreille. Les patients présentant une surdité congénitale suspectée d’être liée à OTOF sont encouragés à consulter un ORL ou un audiologiste pour un diagnostic génétique précis et discuter des options thérapeutiques disponibles.",
+  "mots_cles": [
+    "surdité génétique",
+    "thérapie génique",
+    "OTOF",
+    "Otarmeni",
+    "audition"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-26T06:26:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Sonotone_77_hearing_aid_with_ruler.jpg/1280px-Sonotone_77_hearing_aid_with_ruler.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Karitxa",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sonotone_77_hearing_aid_with_ruler.jpg",
+    "legende": "Sonotone 77 hearing aid",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Sonotone 77 hearing aid with ruler.jpg"
+  },
+  "sources": [
+    {
+      "media": "Entrevue",
+      "titre": "Surdité de naissance : la thérapie génique permet à des enfants d’entendre pour la première fois",
+      "url": "https://entrevue.fr/sante/surdite-de-naissance-la-therapie-genique-permet-a-des-enfants-dentendre/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
