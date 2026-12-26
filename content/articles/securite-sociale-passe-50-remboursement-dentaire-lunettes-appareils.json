@@ -1,0 +1,33 @@
+{
+  "slug": "securite-sociale-passe-50-remboursement-dentaire-lunettes-appareils",
+  "titre": "Sécurité sociale passe à 50 % de remboursement dentaire, lunettes et appareils auditifs dès 2027",
+  "chapeau": "À compter du 1er janvier 2027, l’Assurance maladie ne couvrira plus que la moitié des frais dentaires, des lunettes et des aides auditives. Les assurés sans mutuelle devront donc assumer le reste du coût.",
+  "corps": "## Remboursement limité à 50 % pour trois postes de santé\nÀ partir du 1er janvier 2027, la Sécurité sociale appliquera un taux de prise en charge de 50 % aux soins dentaires, aux lunettes et aux appareils auditifs. Cette mesure concerne l’ensemble des assurés, qu’ils soient salariés, retraités ou bénéficiaires du régime général.\n\n## Impact pour les assurés sans mutuelle\nLes patients qui ne disposent pas d’une complémentaire santé devront régler la moitié des dépenses liées à ces soins. Le texte ne précise pas les montants exacts, mais l’effet est une hausse de la part à la charge du patient. Les personnes bénéficiant d’une mutuelle pourront, selon les garanties de leur contrat, être remboursées du solde restant.\n\n## Certaines catégories restent exclues\nLe communiqué indique que des cas particuliers ne seront pas concernés par la réduction du taux de remboursement, sans toutefois détailler quels profils ou quelles situations sont concernés. Il convient donc de vérifier auprès de son organisme assureur ou de son professionnel de santé les éventuelles dérogations.\n\n## Que faire face à ce changement ?\nPour anticiper la hausse des dépenses, les assurés sont invités à se rapprocher de leur mutuelle afin de connaître les niveaux de prise en charge applicables.\n\nLes usagers sont donc appelés à se renseigner rapidement pour éviter toute surprise lors du règlement de leurs factures de soins.",
+  "mots_cles": [
+    "remboursement",
+    "Sécurité sociale",
+    "mutuelle",
+    "dentaire",
+    "lunettes"
+  ],
+  "rubrique": "soins",
+  "publie_le": "2026-12-26T15:56:42+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/S%C3%A9curit%C3%A9_sociale_de_l%27alimentation.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Unknown author Unknown author",
+    "licence": "CC BY-SA 2.5",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9curit%C3%A9_sociale_de_l%27alimentation.png",
+    "legende": "Sécurité sociale de l'alimentation",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Sécurité sociale de l'alimentation.png"
+  },
+  "sources": [
+    {
+      "media": "leconseilpatrimoine.fr",
+      "titre": "Dentiste, lunettes, appareils auditifs : la Sécu ne remboursera plus que 50 % au 1er janvier. Combien paierez-vous sans mutuelle ?",
+      "url": "https://www.leconseilpatrimoine.fr/actualites/investissement/banque-assurance/remboursement-dentaire-lunettes-audition-2027-sans-mutuelle/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
