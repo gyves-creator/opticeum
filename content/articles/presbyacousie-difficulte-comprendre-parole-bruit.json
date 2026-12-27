@@ -1,0 +1,33 @@
+{
+  "slug": "presbyacousie-difficulte-comprendre-parole-bruit",
+  "titre": "Presbyacousie : la difficulté à comprendre la parole dans le bruit",
+  "chapeau": "En France, 30 % des plus de 65 ans présentent déjà des signes de perte auditive liée à l’âge. Le premier indice est souvent la difficulté à distinguer la parole du bruit ambiant.",
+  "corps": "La presbyacousie, perte d’audition progressive qui débute généralement autour de 50 ans, touche d’abord les hautes fréquences et les deux oreilles de façon similaire. Selon le portail national d'information pour les personnes âgées, 30 % des Français de plus de 65 ans affichent déjà des signes de ce phénomène.\n\n## La première difficulté : comprendre la parole dans le bruit\nDans un repas de famille ou une réunion, la conversation devient rapidement incompréhensible lorsque plusieurs personnes parlent simultanément. L’Assurance maladie résume le problème ainsi : « La personne entend mais ne comprend pas ». Cette gêne n’est pas liée à une perte de volume, mais à la capacité réduite du système auditif à séparer la parole du bruit de fond.\n\n## Signes d’alerte au quotidien\nParmi les indices qui peuvent alerter, on retrouve le besoin de faire répéter les interlocuteurs, l’augmentation du volume de la télévision, ainsi que la difficulté à saisir les voix féminines ou infantiles, qui sont plus aiguës. La Fondation pour l’Audition précise que des acouphènes ou une hypersensibilité aux sons peuvent également apparaître à mesure que la presbyacousie progresse.\n\n## Vers un dépistage précoce et une prise en charge adaptée\nDès les premiers symptômes, il est recommandé de consulter le médecin traitant, qui orientera vers un ORL (oto‑rhinolaryngologiste) pour réaliser un bilan auditif. Si la perte est irréversible, les appareils auditifs permettent de compenser le déficit ; certains sont intégralement remboursés grâce au dispositif 100 % Santé. L’Assurance maladie souligne que la prise en charge précoce est cruciale, la perte auditive non corrigée étant associée à un risque accru d’isolement social, de dépression et de déclin cognitif.\n\n## Prévention et suivi régulier\nMême si le vieillissement de l’oreille interne est inéluctable, limiter le volume et la durée d’utilisation des écouteurs, porter des protections auditives dans les environnements bruyants et faire contrôler régulièrement son audition sont des gestes simples pour ralentir la progression de la presbyacousie.\n\nÀ l’horizon 2050, l’Assurance maladie estime qu’un Français sur trois pourrait être concerné, soulignant l’importance d’une vigilance accrue auprès des personnes âgées.",
+  "mots_cles": [
+    "presbyacousie",
+    "perte auditive",
+    "acouphènes",
+    "appareils auditifs",
+    "dépression"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-27T10:26:46+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/A_hearing_test_machine.jpg/1280px-A_hearing_test_machine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Onwuka Glory",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:A_hearing_test_machine.jpg",
+    "legende": "This machine is in the Special needs department. It is used for testing the level of sound heard in the ear.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:A hearing test machine.jpg"
+  },
+  "sources": [
+    {
+      "media": "Linternaute.com",
+      "titre": "Le premier signe de la presbyacousie est souvent la difficulté à distinguer la parole du bruit de fond",
+      "url": "https://www.linternaute.com/sante/id/11320227-article-presbyacousie/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
