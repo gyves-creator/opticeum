@@ -1,0 +1,32 @@
+{
+  "slug": "edn2-nouvelle-cible-prevenir-perte-vision-chez-hypertendus",
+  "titre": "EDN2, nouvelle cible pour prévenir la perte de vision chez les hypertendus",
+  "chapeau": "Des chercheurs de l'Université polytechnique de Hong Kong ont mis en évidence le rôle de l'endothéline‑2 dans la neuroinflammation rétinienne liée à l'hypertension. Leur étude suggère qu'inhiber cette voie pourrait protéger la vue des patients hypertendus, même en l'absence de pression intraoculaire élevée.",
+  "corps": "## L'endothéline‑2 au cœur de la neuroinflammation rétinienne\nL’hypertension est reconnue comme facteur de risque du glaucome, mais le mécanisme exact qui conduit à la détérioration de la rétine restait obscur. Une équipe de l'Université polytechnique de Hong Kong (PolyU) a identifié l’endothéline‑2 (EDN2), une protéine de signalisation vasculaire, comme acteur central. Selon la publication intitulée « La neuroinflammation médiée par l’endothéline‑2 entraîne un dysfonctionnement rétinien hypertensif » dans la revue *Hypertension*, EDN2 déclenche une inflammation neuronale qui compromet la fonction rétinienne, indépendamment de la pression intraoculaire (PIO).\n\n## Preuves expérimentales chez le rat hypertendu\nLes chercheurs ont étudié des rats spontanément hypertendus, un modèle animal largement utilisé pour reproduire l’hypertension chronique chez l’homme. Chez ces animaux, ils ont observé une dégénérescence progressive de la rétine sur les plans fonctionnel, structural, vasculaire et moléculaire, même lorsque la PIO était normale. L’inactivation génétique d’EDN2, ainsi que le blocage pharmacologique du récepteur de type A de l’endothéline, ont restauré le flux sanguin rétinien, normalisé le calibre des vaisseaux et limité les marqueurs de neuroinflammation. Ces résultats suggèrent que cibler EDN2 pourrait interrompre la cascade inflammatoire à l’origine de la perte de vision.\n\nSi ces observations se confirment chez l’homme, la modulation d’EDN2 pourrait devenir une stratégie thérapeutique complémentaire aux traitements classiques qui visent uniquement la réduction de la PIO. Pour les patients hypertendus, cela ouvre la perspective d’une prise en charge plus ciblée de la santé rétinienne. En attendant des essais cliniques, il reste recommandé aux personnes présentant une hypertension de faire contrôler régulièrement leur vue par un ophtalmologiste, notamment en cas de troubles visuels soudains ou de diminution progressive de la netteté.\n\n## Vers des thérapies géniques ou biologiques\nLes auteurs évoquent le développement futur de thérapies géniques locales ou de produits biologiques visant à bloquer EDN2. Cette orientation thérapeutique est encore au stade pré‑clinique, mais elle constitue une piste prometteuse pour prévenir la cécité permanente chez des millions de patients à long terme.",
+  "mots_cles": [
+    "hypertension",
+    "glaucome",
+    "endothéline‑2",
+    "neuroinflammation",
+    "rétine"
+  ],
+  "rubrique": "maladies-yeux",
+  "publie_le": "2026-12-27T06:26:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Hkpolyu.jpg/1280px-Hkpolyu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Simon Shek",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Hkpolyu.jpg",
+    "legende": "Hong Kong Polytechnic University Local at Hung Hom, Kowloon.",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "ma-clinique",
+      "titre": "La découverte de la voie de signalisation vasculaire offre un espoir de réduire le risque de perte de vision chez les patients hypertendus",
+      "url": "https://ma-clinique.fr/la-decouverte-de-la-voie-de-signalisation-vasculaire-offre-un-espoir-de-reduire-le-risque-de-perte-de-vision-chez-les-patients-hypertendus"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
