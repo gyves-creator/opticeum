@@ -1,0 +1,33 @@
+{
+  "slug": "chirurgie-vitreoretinienne-marocaine-diffusee-direct-florence",
+  "titre": "Chirurgie vitréorétinienne marocaine diffusée en direct à Florence",
+  "chapeau": "Le Dr Mohamed Zidi a réalisé en direct deux interventions de rétinopathie diabétique depuis Casablanca, sous le regard de près de 2 000 spécialistes réunis au congrès FLORetina à Florence. L’opération, suivie en 3D, a été accompagnée d’une présentation d’une étude pilote d’un traitement adjuvant et d’un débat sur le méthotrexate contre les récidives de décollement de rétine.",
+  "corps": "## Une diffusion en temps réel depuis Casablanca\nDébut décembre, le chirurgien vitréorétinien marocain Mohamed Zidi a opéré deux yeux atteints de rétinopathie diabétique dans un bloc de Casablanca. La séance a été retransmise en direct, en trois dimensions, à un auditoire d’environ 2 000 spécialistes de la rétine présents au congrès FLORetina, organisé à Florence du 3 au 6 décembre. Le panel international, animé par le Professeur Donald D’Amico, Steve Charles et Claus Eckardt, a commenté chaque geste, sans montage ni seconde prise, offrant ainsi une visibilité totale sur les difficultés rencontrées.\n\n## Une étude pilote sur un traitement adjuvant\nLe 3 décembre, le Dr Zidi a présenté une étude pilote portant sur un traitement adjuvant destiné à augmenter le taux de succès des chirurgies vitréorétiniennes. Selon ses propos, cette recherche s’appuie sur la plus grande série mondiale jamais rassemblée pour cette indication et devrait être publiée à l’international.\n\n## Débat international sur le méthotrexate\nLors d’une table ronde du même congrès, le Dr Zidi a participé à une discussion consacrée à l’usage du méthotrexate pour prévenir les récidives de décollement de rétine. Le débat, animé par le président du congrès, le Professeur Stanislao Rizzo, a permis d’échanger sur les bénéfices potentiels de ce médicament dans le cadre post‑opératoire.\n\n## Impact sur la formation et la reconnaissance\nLa participation du Maroc, représenté uniquement par le centre de Casablanca, a été soulignée comme une preuve du niveau d’expertise atteint par les chirurgiens locaux. Le Dr Zidi a rappelé que, il y a vingt ans, la spécialité était peu développée dans le pays, tandis qu’aujourd’hui elle figure parmi les rares équipes sélectionnées pour ce type de diffusion en direct. Cette visibilité internationale contribue à la formation continue des chirurgiens de rétine et à l’amélioration de la qualité des soins en Afrique et dans le monde arabe.",
+  "mots_cles": [
+    "rétinopathie diabétique",
+    "chirurgie vitréorétinienne",
+    "FLORetina",
+    "méthotrexate",
+    "traitement adjuvant"
+  ],
+  "rubrique": "maladies-yeux",
+  "publie_le": "2026-12-28T06:26:45+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Veterinary_eye_cure.jpg/1280px-Veterinary_eye_cure.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Tulumnes",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Veterinary_eye_cure.jpg",
+    "legende": "veterinary ophthalmic ointment containing cyclosporine for the cure of Dry eye syndrome (DES) also known as keratoconjunctivitis sicca (KCS)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Veterinary eye cure.jpg"
+  },
+  "sources": [
+    {
+      "media": "Hespress Français",
+      "titre": "Chirurgie de la rétine : le savoir-faire marocain brille en direct à Florence",
+      "url": "https://fr.hespress.com/501907-chirurgie-de-la-retine-le-savoir-faire-marocain-brille-en-direct-a-florence.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
