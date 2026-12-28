@@ -1,0 +1,33 @@
+{
+  "slug": "remboursements-sante-diminues-janvier-2027-medicaments-dentistes",
+  "titre": "Remboursements santé diminués dès janvier 2027 : médicaments et dentistes",
+  "chapeau": "À compter du 1er janvier 2027, la Sécurité sociale réduit le taux de prise en charge de plusieurs soins courants. Les patients devront donc assumer une part plus importante du coût des médicaments, des soins dentaires, des aides auditives et de certains dispositifs médicaux.",
+  "corps": "## Médicaments jugés à service médical modéré voient leur taux chuter\nLe gouvernement a décidé, via un arrêté publié au Journal officiel le 19 décembre, de réviser à la baisse les remboursements de nombreux médicaments classés « service médical rendu modéré ou faible » par la Haute Autorité de santé (HAS), l’organisme chargé d’évaluer l’efficacité des traitements. Ainsi, le Smecta en sachets, utilisé contre la diarrhée, passe de 30 % à 15 % de remboursement, tandis que le Spasfon en comprimés voit son taux passer de 15 % à 5 %. Les médicaments habituellement remboursés à 65 % ou 100 % ne sont pas concernés.\n\nUn mécanisme appelé franchise médicale, qui déduit un euro du montant remboursé pour chaque boîte, réduit encore davantage le remboursement du Smecta : pour une boîte à 4,99 €, le patient ne recevra que 0,75 € en 2027, sauf s’il bénéficie d’une exemption ou a atteint le plafond annuel.\n\n## Dentistes, appareils auditifs et lunettes : la prise en charge passe à 50 %\nLes consultations chez le chirurgien‑dentiste ainsi que les actes de prévention (détartrage, traitement d’une carie, extraction) seront remboursés à 50 % du tarif conventionnel, contre 60 % actuellement. Une visite facturée 23 € ne donnera plus qu’un remboursement de 11,50 €.\n\nLe remboursement des aides auditives, calculé sur la base de remboursement (le montant de référence fixé par l’Assurance maladie), diminue également de 60 % à 50 %. Pour les personnes de 20 ans et plus, la participation de la Sécurité sociale passe de 240 € à 200 € par appareil, soit une différence de 40 €. Chez les moins de 20 ans ou les personnes atteintes de cécité, la prise en charge passe de 840 € à 700 €.\n\nLes lunettes, lentilles remboursables et certains pansements subissent la même réduction de 60 % à 50 % du taux de remboursement. En revanche, les équipements de grand appareillage comme les fauteuils roulants ou les orthèses sur mesure restent couverts à 100 %.\n\n## Transports médicaux et autres dispositifs également concernés\nLe taux de remboursement des transports à motif médical (ambulance, taxi conventionné, véhicule sanitaire léger) baisse de 55 % à 50 %. Un trajet facturé 100 € donnera donc 5 € de remboursement en moins.\n\nCes baisses s’inscrivent dans la volonté de contenir les dépenses de l’Assurance maladie. Les patients concernés sont invités à vérifier leurs droits auprès de leur médecin traitant, dentiste, audioprothésiste ou opticien, notamment pour connaître les éventuelles exonérations de la franchise médicale ou les plafonds de prise en charge applicables.",
+  "mots_cles": [
+    "remboursement",
+    "santé",
+    "médicaments",
+    "dentiste",
+    "aides auditives"
+  ],
+  "rubrique": "soins",
+  "publie_le": "2026-12-28T17:26:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Ophthalmologist_Hospital_Cameroon_10.jpg/1280px-Ophthalmologist_Hospital_Cameroon_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Happi Raphael",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ophthalmologist_Hospital_Cameroon_10.jpg",
+    "legende": "This is an image with the theme \" Health and Wellness in Africa \" from:",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Ophthalmologist Hospital Cameroon 10.jpg"
+  },
+  "sources": [
+    {
+      "media": "Linternaute.com",
+      "titre": "Médicaments, dentiste, lunettes… Ces dépenses de santé seront moins bien remboursées dès le 1er janvier 2027",
+      "url": "https://www.linternaute.com/sante/id/11324107-article-changements-sante-2027/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
