@@ -1,0 +1,32 @@
+{
+  "slug": "appareils-auditifs-100-sante-elimine-frein-prix",
+  "titre": "Appareils auditifs : le 100 % Santé élimine le frein du prix",
+  "chapeau": "Le dispositif 100 % Santé permet aux adultes de 20 ans et plus d’obtenir un appareil auditif de classe I sans frais, le prix étant plafonné à 950 € par oreille. Malgré ce remboursement intégral, de nombreux patients restent sans aide auditive faute d’information ou de suivi.",
+  "corps": "## Un remboursement intégral grâce au 100 % Santé\nEn France, le dispositif 100 % Santé prévoit que les appareils auditifs de classe I, répondant à des critères de qualité fixés par la réglementation, soient remboursés à 100 % lorsqu’ils sont prescrits par un ORL (oto‑rino‑laryngologiste) et que le patient possède une complémentaire santé responsable ou la Complémentaire santé solidaire. Le coût maximal autorisé est de 950 € par oreille pour les adultes de 20 ans et plus.\n\n## Pourquoi beaucoup restent non appareillés\nAlain Chekroun, audioprothésiste chez Audika, signale qu’une partie importante de la population qui aurait besoin d’un appareil ne le fait pas. Le manque d’information et la tendance à repousser les démarches de santé expliquent en partie ce phénomène. Il rappelle que « Mieux vaut un appareillage de classe I bien adapté que rien du tout ». L’appareil de classe I, bien que moins technologique que les modèles de classe II, offre un confort auditif suffisant pour la plupart des besoins quotidiens.\n\n## Accompagnement et période d’essai\nL’audioprothésiste, professionnel spécialisé dans l’audition, assure un suivi personnalisé : réglages, rendez‑vous de contrôle et adaptation progressive du dispositif. Un essai gratuit de 30 jours est proposé aux patients munis d’une ordonnance, afin de vérifier le confort avant toute décision d’achat.\n\n## Vers une meilleure utilisation du dispositif\nLes ORL soulignent l’importance d’un accompagnement dès le diagnostic et tout au long du port de l’appareil. Le dispositif 100 % Santé élimine le frein financier, mais son succès dépend désormais de la diffusion de l’information et de la prise en charge globale par les professionnels de santé. Les patients qui ressentent une perte auditive devraient consulter leur médecin traitant, qui pourra les orienter vers un ORL pour obtenir une prescription adaptée.",
+  "mots_cles": [
+    "appareil auditif",
+    "100% Santé",
+    "remboursement",
+    "audioprothésiste",
+    "classe I"
+  ],
+  "rubrique": "soins",
+  "publie_le": "2026-12-29T14:26:40+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Rue_Patenotre_%C3%A0_Rambouillet_le_28_mai_2017_-_08.jpg/1280px-Rue_Patenotre_%C3%A0_Rambouillet_le_28_mai_2017_-_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Lionel Allorge",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rue_Patenotre_%C3%A0_Rambouillet_le_28_mai_2017_-_08.jpg",
+    "legende": "Raymond Patenôtre street in Rambouillet , France .",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Sud Ouest",
+      "titre": "Appareils auditifs : le prix n’est plus un frein [Publi-info]",
+      "url": "https://www.sudouest.fr/publi-infos/appareils-auditifs-le-prix-n-est-plus-un-frein-publi-info-32051181.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
