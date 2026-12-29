@@ -1,0 +1,32 @@
+{
+  "slug": "montpon-menesterol-lance-offre-telemedecine-ophtalmologie",
+  "titre": "Montpon-Ménestérol lance une offre de télémédecine en ophtalmologie",
+  "chapeau": "Une nouvelle plateforme mêle téléconsultation et orthoptie pour raccourcir les délais d’accès aux soins oculaires en zone rurale. Le dispositif, né d’une coopération régionale, permet aux patients de bénéficier d’un suivi à distance avant d’être orientés vers des consultations en présentiel si nécessaire.",
+  "corps": "## Télémédecine et orthoptie au cœur de l’offre locale\nDepuis la fin du mois de novembre, la maison de santé de Montpon‑Ménestérol propose un service combiné d’ophtalmologie et d’orthoptie. Les orthoptistes présents sur place effectuent les examens visuels, puis transmettent les résultats aux trois ophtalmologues référents – le Dr Thomas Darquies, le Dr Mor N’Diaye et le Dr Paul‑Henri Seguy – qui les analysent à distance. Cette organisation vise à réduire les temps d’attente et à limiter les déplacements des habitants du territoire.\n\n## Un suivi à distance, puis une prise en charge en présentiel\nChaque semaine, à partir de février, un ophtalmologue se rendra à Montpon‑Ménestérol pour examiner les patients dont le dossier nécessite une présence physique. Les cas jugés plus complexes seront dirigés vers les cabinets partenaires de Libourne ou de Bergerac. Le Dr Thomas Darquies décrit le rôle de l’ophtalmologue comme « L’ophtalmologue est tout le temps derrière », soulignant la continuité du suivi malgré la distance.\n\n## Accès simplifié et accompagnement personnalisé\nLes résidents peuvent prendre rendez‑vous en ligne ou contacter le secrétariat pour être rappelés. Charles Deslis, orthoptiste, précise que chaque patient doit repartir avec une solution adaptée, rappelant ainsi l’importance d’un accompagnement individualisé. Le dispositif s’appuie sur la collaboration entre Visu33, implantée en Gironde, et OphtaCentre, présent à Libourne et Bergerac, deux structures déjà actives dans le domaine de la télémédecine ophtalmologique.\n\nLes locaux, aménagés par la communauté de communes Isle Double Landais, offrent deux salles opérationnelles sur quatre, laissant la possibilité d’étendre les activités selon les besoins du territoire. La rééducation orthoptique est envisagée comme prochaine étape, renforçant ainsi l’offre de soins spécialisés en milieu rural.",
+  "mots_cles": [
+    "télémédecine",
+    "ophtalmologie",
+    "orthoptie",
+    "rural",
+    "consultation à distance"
+  ],
+  "rubrique": "maladies-yeux",
+  "publie_le": "2026-12-29T10:26:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Montpon-M%C3%A9nest%C3%A9rol_-_place_Aur%C3%A9lien_Brug%C3%A8re.jpg/1280px-Montpon-M%C3%A9nest%C3%A9rol_-_place_Aur%C3%A9lien_Brug%C3%A8re.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "AirScott",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Montpon-M%C3%A9nest%C3%A9rol_-_place_Aur%C3%A9lien_Brug%C3%A8re.jpg",
+    "legende": "Montpon-Ménestérol - place Aurélien Brugère",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Sud Ouest",
+      "titre": "Montpon-Ménestérol : la maison de santé propose une nouvelle offre de soins en ophtalmologie",
+      "url": "https://www.sudouest.fr/dordogne/montpon-menesterol/montpon-menesterol-la-maison-de-sante-propose-une-nouvelle-offre-de-soins-en-ophtalmologie-31956315.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
