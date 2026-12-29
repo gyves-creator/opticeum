@@ -1,0 +1,33 @@
+{
+  "slug": "detecter-perte-auditive-3-minutes-grace-app-hora",
+  "titre": "Détecter une perte auditive en 3 minutes grâce à l’app Höra",
+  "chapeau": "Une télévision jugée trop forte ou des phrases à répéter peuvent révéler une perte auditive. En France, l’application gratuite Höra permet de repérer un trouble de l’audition en trois minutes.",
+  "corps": "## Signes du quotidien qui trahissent une perte auditive\nUne télévision que l’entourage trouve trop forte ou la nécessité de faire répéter une phrase sont des indicateurs fréquents d’une baisse d’audition. La liste des alertes publiée par Ameli comprend également la difficulté à comprendre les voix aiguës ou les personnes qui parlent rapidement, les sifflements ou bourdonnements dans les oreilles (acouphènes) et une gêne face à certains sons. La presbyacousie, perte liée à l’âge, apparaît généralement autour de 50 ans et se manifeste d’abord dans le bruit avant de s’étendre au calme.\n\n## Höra, test gratuit de dépistage en trois minutes\nL’application Höra, proposée par la Fondation Pour l’Audition, se télécharge sur un smartphone. Elle mesure la capacité à reconnaître des chiffres prononcés au milieu d’un bruit de fond. Le résultat indique la présence éventuelle d’un trouble auditif, sans remplacer un diagnostic médical. Après 60 ans, le questionnaire HHIE‑S, composé de dix questions, peut également aider à évaluer la gêne ressentie.\n\n## Quand consulter en urgence\nUne perte auditive survenue en moins de 24 heures nécessite une prise en charge immédiate : il faut contacter un ORL en urgence ou se rendre à l’hôpital le plus proche. Sans traitement rapide, la perte peut devenir définitive. En cas de traumatisme crânien, de bruit très intense suivi de symptômes persistants, de vertiges, d’acouphènes ou d’otites à répétition, il faut également consulter un ORL. Le numéro d’urgence 15 ou le 112 sont à appeler pour un traumatisme ou une infection grave, tandis que le 114, gratuit et accessible par SMS, est dédié aux personnes sourdes ou malentendantes.\n\n## Parcours de prise en charge et remboursement\nLe médecin traitant constitue la première porte d’entrée et oriente vers un ORL ou un généraliste formé à l’otologie. L’examen comprend un contrôle des tympans et une audiométrie, qui mesure les sons perçus par chaque oreille. L’appareillage est prescrit après au moins six ans de perte et la prescription peut être faite par l’ORL ou le généraliste. L’audioprothésiste remet un devis normalisé, propose un essai d’au moins 30 jours et doit présenter au moins une offre « 100 % Santé » par oreille. Le prix de l’appareil est limité à 950 € à partir de 20 ans, la base de remboursement de la Sécurité sociale étant de 400 € par dispositif pour un adulte. La date de signature du devis détermine le taux de prise en charge, la Sécurité sociale réduisant le remboursement à partir de janvier.",
+  "mots_cles": [
+    "perte auditive",
+    "Höra",
+    "aide auditive",
+    "presbyacousie",
+    "recherche médicale"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-29T06:26:48+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Fondation_pour_l%E2%80%99audition_headquarters.jpg/1280px-Fondation_pour_l%E2%80%99audition_headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "BobVillars",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Fondation_pour_l%E2%80%99audition_headquarters.jpg",
+    "legende": "Siège de la Fondation pour l’audition à Paris",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Fondation pour l’audition headquarters.jpg"
+  },
+  "sources": [
+    {
+      "media": "Stéphane Larue",
+      "titre": "Perte auditive : télé trop forte, mots répétés, testez-vous en 3 minutes",
+      "url": "https://stephanelarue.com/perte-auditive-tele-trop-forte-mots-repetes-testez-vous-en-3-minutes/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
