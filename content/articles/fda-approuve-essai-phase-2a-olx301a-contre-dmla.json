@@ -1,0 +1,33 @@
+{
+  "slug": "fda-approuve-essai-phase-2a-olx301a-contre-dmla",
+  "titre": "FDA approuve l’essai de phase 2a d’OLX301A contre la DMLA",
+  "chapeau": "Le fabricant OliX a obtenu aux États‑Unis l’autorisation de la FDA pour lancer un essai de phase 2a évaluant le candidat‑médicament OLX301A chez des patients atteints de dégénérescence maculaire liée à l’âge avec atrophie géographique. L’étude, qui réunira 64 participants, mesurera notamment la préservation de la zone ellipsoïde de la rétine ainsi que l’acuité visuelle corrigée.",
+  "corps": "## Essai de phase 2a aux États‑Unis\nOliX a vu sa demande d’Investigational New Drug (IND) approuvée par la Food and Drug Administration (FDA), l’autorité américaine de santé. Cette autorisation suit des démarches similaires auprès du ministère coréen de la Sécurité des aliments et des médicaments et des validations antérieures en Australie et en Nouvelle‑Zélande.\n\nL’essai de phase 2a impliquera 64 patients présentant une dégénérescence maculaire liée à l’âge (DMLA) avec atrophie géographique (GA) dans les deux yeux. Le critère principal sera la variation du volume de la zone ellipsoïde (EZ), indicateur structural de l’intégrité des photorécepteurs rétiniens. Des mesures secondaires porteront sur l’acuité visuelle corrigée maximale (BCVA) et l’acuité visuelle corrigée en faible luminosité (LL‑BCVA).\n\n## Mécanisme du candidat‑médicament\nOLX301A, désigné sous le nom de composé OLX10212, agit en inhibant sélectivement l’expression du gène MyD88, impliqué dans les réponses inflammatoires et la mort cellulaire rétinienne. Des études animales antérieures ont montré une protection de la structure et de la fonction rétiniennes, tandis qu’une phase 1 américaine a indiqué un profil de sécurité favorable et un potentiel d’amélioration de la BCVA.\n\nLe responsable d’OliX, Lee Dong‑ki, a souligné la forte demande médicale pour des traitements qui améliorent la fonction visuelle des patients atteints de DMLA. Le groupe compte poursuivre les essais multinationaux afin d’évaluer la valeur thérapeutique différenciée d’OLX301A et d’alimenter les discussions de licence avec des partenaires pharmaceutiques mondiaux.",
+  "mots_cles": [
+    "DMLA",
+    "essai clinique",
+    "OLX301A",
+    "FDA",
+    "vision"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-29T13:26:43+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/2015-12-07_Uai_Oli_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Staff of the president",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:2015-12-07_Uai_Oli_1.jpg",
+    "legende": "Baucau Uai-Oli, 07 Dezembru 2015 – S.E. Prezidente Repúblika, Taur Matan Ruak, iha Segunda lorokraik hala’o diálogu komunitáriu ho komunidade no autoridades lokal sira husi Suku Uia-Oli, Postu Adminis",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:2015-12-07 Uai Oli 1.jpg"
+  },
+  "sources": [
+    {
+      "media": "Money Today",
+      "titre": "OliX wins US approval for Phase 2a trial of macular degeneration treatment",
+      "url": "https://www.mt.co.kr/en/thebio/2026/12/29/2026122916322725844"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
