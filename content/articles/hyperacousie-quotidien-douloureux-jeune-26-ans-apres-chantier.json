@@ -1,0 +1,33 @@
+{
+  "slug": "hyperacousie-quotidien-douloureux-jeune-26-ans-apres-chantier",
+  "titre": "Hyperacousie : le quotidien douloureux d’un jeune de 26 ans après un chantier",
+  "chapeau": "Nathan Roy, 26 ans, vit chaque son comme une agression physique depuis une exposition non protégée à un chantier en 2022. Son témoignage relance le débat sur la reconnaissance du handicap lié à l’hyperacousie.",
+  "corps": "## Une exposition au bruit déclenche l’hyperacousie\nNathan Roy, habitant aux Achards, a été exposé sans protection aux bruits d’un chantier en avril 2022. Cette exposition a entraîné le développement d’une hyperacousie, c’est‑à‑dire une hypersensibilité auditive où les sons du quotidien – vaisselle, eau qui coule, moteurs – provoquent des douleurs aiguës et une fatigue extrême. Le jeune homme décrit chaque son comme une \"agression physique\" et porte en permanence un casque antibruit.\n\n## Un diagnostic tardif et la reconnaissance du handicap\nAprès plusieurs démarches, Nathan a obtenu un diagnostic au CHU de Nantes. Il a également reçu une Reconnaissance de la Qualité de Travailleur Handicapé (RQTH), bien que cette reconnaissance ne soit pas assortie d’indemnité. Soutenu par ses parents et des associations de patients, il milite désormais pour que l’hyperacousie soit reconnue comme un handicap invisible.\n\n## Vers une meilleure prise en charge\nLe témoignage, qui a attiré plus d’un million de lecteurs sur le site du Journal des Sables, met en lumière la nécessité d’une prise en charge précoce. Les personnes présentant des symptômes similaires sont invitées à consulter un ORL (oto‑rhino‑laryngologiste) ou un audiologiste afin d’obtenir un avis spécialisé et, le cas échéant, une prise en charge adaptée.\n\n## Un appel à la reconnaissance officielle\nEn appelant à la reconnaissance officielle de ce trouble, Nathan souligne l’impact social et professionnel de l’hyperacousie. Son histoire illustre les difficultés rencontrées par les patients pour faire reconnaître un handicap qui ne se voit pas, mais qui altère profondément la qualité de vie.",
+  "mots_cles": [
+    "hyperacousie",
+    "handicap invisible",
+    "exposition au bruit",
+    "diagnostic ORL",
+    "RQTH"
+  ],
+  "rubrique": "acouphenes-bruit",
+  "publie_le": "2026-12-29T17:56:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Chantier_du_CHU_%C3%8Ele_de_Nantes_%28f%C3%A9vrier_2024%29.JPG/1280px-Chantier_du_CHU_%C3%8Ele_de_Nantes_%28f%C3%A9vrier_2024%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Benoît Prieur",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Chantier_du_CHU_%C3%8Ele_de_Nantes_(f%C3%A9vrier_2024).JPG",
+    "legende": "Chantier du CHU Île de Nantes (février 2024)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Chantier du CHU Île de Nantes (février 2024).JPG"
+  },
+  "sources": [
+    {
+      "media": "Actu.fr",
+      "titre": "Chaque son lui provoque \"une douleur aiguë\" : l'histoire de Nathan, qui souffre d'hyperacousie, vous a ému en 2026",
+      "url": "https://actu.fr/pays-de-la-loire/les-achards_85152/chaque-son-lui-provoque-une-douleur-aigue-lhistoire-de-nathan-qui-souffre-dhyperacousie-vous-a-emu-en-2026_65231192.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
