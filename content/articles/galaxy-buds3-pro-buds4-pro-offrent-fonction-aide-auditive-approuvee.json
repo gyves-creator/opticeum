@@ -1,0 +1,37 @@
+{
+  "slug": "galaxy-buds3-pro-buds4-pro-offrent-fonction-aide-auditive-approuvee",
+  "titre": "Galaxy Buds3 Pro et Buds4 Pro offrent une fonction d’aide auditive approuvée FDA",
+  "chapeau": "Samsung a déployé aux États-Unis une fonction d’aide auditive intégrée aux Galaxy Buds3 Pro et Buds4 Pro, validée par la FDA en août 2026. Cette solution cible les adultes de 18 ans et plus présentant une perte auditive légère à modérée, sans besoin d’ordonnance.",
+  "corps": "## Une audiométrie de cinq minutes directement sur les écouteurs\nLes Galaxy Buds3 Pro et Buds4 Pro proposent un test auditif autonome d’une durée d’environ cinq minutes. Le smartphone Galaxy diffuse des sons purs de différentes fréquences dans chaque oreille ; l’utilisateur indique les sons perçus. Le résultat, présenté sous forme d’audiogramme, classe chaque oreille sur une échelle de sept niveaux, de l’audition normale à la perte sévère à profonde. Samsung affirme que la précision de cet audiogramme est comparable à celle d’un bilan réalisé par un professionnel de l’audition.\n\n## Amplification ciblée grâce à la formule NAL‑NL2\nÀ partir de l’audiogramme, la fonction \"Hearing Aid\" applique la formule NAL‑NL2, un calcul couramment utilisé pour ajuster les appareils auditifs sur ordonnance. Elle renforce notamment les fréquences aiguës, les chuchotements et les voix éloignées, tout en laissant l’utilisateur régler le volume, la directionnalité et la réduction du bruit. Chaque paire d’écouteurs s’ajuste individuellement, de sorte que deux utilisateurs n’entendent pas exactement la même chose.\n\n## Protection sonore automatique et exigences techniques\nEn mode \"Ambient\", les écouteurs mesurent en continu le niveau sonore ambiant et atténuent automatiquement les pics supérieurs à 80 dB, avec une réduction perçue pouvant atteindre 20 dB selon le fabricant. Cette fonction ne nécessite aucune manipulation supplémentaire.\n\nLe dispositif n’est disponible que sur les Galaxy Buds3 Pro et Buds4 Pro associés à un smartphone Samsung Galaxy équipé d’au moins One UI 9 (Android 17). Les téléphones Android d’autres marques ou les iPhone ne sont pas compatibles. La fonction n’est pour l’instant activée qu’aux États-Unis, où la Food and Drug Administration (FDA), autorité de santé américaine, a validé l’usage en vente libre en août 2026, sans prescription. Android Police indique que Samsung prévoit d’étendre cette aide auditive à la Corée du Sud et à d’autres pays dès le début de 2027.\n\nLes personnes de 18 ans et plus qui éprouvent des difficultés à suivre une conversation dans un environnement bruyant peuvent tester cette fonction directement depuis les réglages \"Hearing Health\" et consulter les résultats dans l’application Samsung Health. En cas de doute sur le degré de perte auditive ou sur l’adaptation de l’appareil, il est recommandé de consulter un audioprothésiste ou un ORL.",
+  "mots_cles": [
+    "aide auditive",
+    "Galaxy Buds",
+    "FDA",
+    "audition"
+  ],
+  "rubrique": "acouphenes-bruit",
+  "publie_le": "2026-12-30T06:27:03+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Disposable_foam_earplugs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Auteur inconnu",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Disposable_foam_earplugs.jpg",
+    "legende": "",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Disposable foam earplugs.jpg"
+  },
+  "sources": [
+    {
+      "media": "Selectra",
+      "titre": "Prothèses auditives trop chères ? Samsung transforme ses écouteurs Galaxy Buds en aides auditives",
+      "url": "https://selectra.info/telecom/actualites/marche/samsung-galaxy-buds-2026-ecouteurs-aide-auditive"
+    },
+    {
+      "media": "Linformatique.org",
+      "titre": "Samsung déploie l’aide auditive FDA sur les Galaxy Buds4 Pro",
+      "url": "https://www.linformatique.org/samsung-galaxy-buds4-pro-aide-auditive-fda-test-protection/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
