@@ -1,0 +1,33 @@
+{
+  "slug": "horloge-circadienne-perturbee-cellules-immunitaires-liee-dmla-seche",
+  "titre": "Horloge circadienne perturbée dans les cellules immunitaires liée à la DMLA sèche",
+  "chapeau": "Des chercheurs du Trinity College de Dublin ont identifié une altération du rythme biologique des cellules immunitaires circulantes chez les patients atteints de dégénérescence maculaire liée à l’âge (DMLA) sèche. Cette découverte, publiée dans la revue Immunity, renforce l’idée d’un rôle du vieillissement du système immunitaire dans la maladie oculaire.",
+  "corps": "La dégénérescence maculaire liée à l’âge (DMLA) représente la première cause de perte de vision centrale chez les personnes de plus de 50 ans. On estime qu’environ 200 millions d’individus dans le monde en sont affectés, et l’Irlande enregistre plus de 7 000 nouveaux cas chaque année.\n\n## Perturbation du rythme circadien dans les cellules immunitaires\nL’équipe dirigée par le Dr Sarah Doyle, professeure d’immunologie à la faculté de médecine de Trinity College, a comparé les cellules immunitaires prélevées dans le sang de patients atteints de DMLA sèche à celles d’individus du même âge sans la maladie. Les analyses génétiques ont montré une expression anormale des gènes qui pilotent l’horloge biologique quotidienne, en particulier une diminution du gène **BMAL1**, élément central du mécanisme circadien.\n\n## Validation préclinique\nEn s’appuyant sur des modèles expérimentaux, les chercheurs ont ensuite réduit l’expression de BMAL1 dans un sous‑ensemble de cellules immunitaires. Cette manipulation a entraîné une aggravation des lésions rétiniennes, suggérant que la dérégulation de l’horloge cellulaire peut directement influencer le développement de la DMLA sèche.\n\nSi la DMLA a longtemps été considérée comme une pathologie oculaire locale, ces résultats apportent des preuves supplémentaires d’une implication du système immunitaire systémique. La découverte ouvre la voie à de futures investigations sur des stratégies visant à rétablir le bon fonctionnement de l’horloge circadienne des cellules immunitaires, bien que aucune recommandation thérapeutique ne soit encore formulée. Les patients présentant des signes de perte de vision centrale – difficulté à lire, à reconnaître les visages ou à conduire – doivent consulter un ophtalmologiste pour un examen complet de la rétine.\n\nLes travaux, publiés dans la revue à comité de lecture *Immunity*, soulignent l’importance d’explorer les interactions entre vieillissement immunitaire et maladies oculaires, un champ encore peu étudié mais prometteur pour la compréhension de la DMLA sèche.",
+  "mots_cles": [
+    "DMLA",
+    "horloge circadienne",
+    "BMAL1",
+    "immunité",
+    "Trinity College Dublin"
+  ],
+  "rubrique": "maladies-yeux",
+  "publie_le": "2026-12-30T13:26:43+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Eye_care_for_leprosy_patient%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "The Leprosy Mission Ireland",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eye_care_for_leprosy_patient,_India.jpg",
+    "legende": "Leprosy can damage the nerves required to blink which can cause cataracts and even blindness if the cornea dries enough to crack. Many cataract surgeries can restore vision and give back the independe",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Eye care for leprosy patient, India.jpg"
+  },
+  "sources": [
+    {
+      "media": "ma-clinique",
+      "titre": "La perturbation de l’horloge circadienne dans les cellules immunitaires du sang est liée à la DMLA sèche",
+      "url": "https://ma-clinique.fr/la-perturbation-de-lhorloge-circadienne-dans-les-cellules-immunitaires-du-sang-est-liee-a-la-dmla-seche"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
