@@ -1,0 +1,32 @@
+{
+  "slug": "arthur-60-ans-adopte-prothese-auditive-oreille-droite",
+  "titre": "Arthur, 60 ans, adopte une prothèse auditive pour son oreille droite",
+  "chapeau": "L’animateur télévisé a annoncé sur Instagram qu’il porte désormais un appareil auditif. Ce changement intervient après une surdité de l’oreille droite détectée dès l’enfance.",
+  "corps": "## Un témoignage public d’une aide auditive\nArthur, animateur connu du grand public, a partagé sur son compte Instagram que, à 60 ans, il a enfin équipé son oreille droite d’une prothèse auditive. Il a plaisanté en déclarant « J’entends enfin tout ce qui se dit », soulignant le contraste avec les années où il devait s’adapter à une perte auditive permanente.\n\n## Un historique d’otites et de perte auditive\nLe présentateur a rappelé que son problème d’audition remontait à son enfance, lorsqu’il a souffert de multiples otites. Des examens médicaux avaient alors confirmé une surdité de l’oreille droite, traitée par une paracentèse, une procédure visant à évacuer le liquide de l’oreille moyenne. Cette condition l’a accompagné tout au long de sa carrière, le poussant à ajuster les installations techniques sur les plateaux de tournage pour mieux entendre les intervenants.\n\n## La prothèse auditive, comment ça fonctionne ?\nUne prothèse auditive, ou appareil auditif, est un dispositif électronique qui capte les sons grâce à un microphone, les amplifie et les transmet à l’oreille via un embout ou un conduit. Elle permet aux personnes présentant une perte auditive de retrouver une meilleure perception des conversations et des ambiances sonores. Le choix du modèle et le réglage sont réalisés par un audioprothésiste après une évaluation de l’audition.\n\n## Vers un quotidien différent\nDepuis l’installation de l’appareil, Arthur décrit un quotidien « un peu différent », où il ne dépend plus uniquement de la partie saine de son audition. Il a profité de l’occasion pour évoquer d’autres projets personnels, comme l’arrivée d’un nouveau chien et l’écriture d’un deuxième livre. Pour les personnes qui suspectent une perte auditive, il reste recommandé de consulter un ORL ou un audioprothésiste afin d’obtenir un diagnostic précis et d’explorer les solutions adaptées.",
+  "mots_cles": [
+    "Arthur",
+    "prothèse auditive",
+    "surdité",
+    "otite",
+    "audioprothésiste"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-30T10:26:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Arthur_2010_c.jpg/1280px-Arthur_2010_c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Siren-Com",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arthur_2010_c.jpg",
+    "legende": "Arthur, animateur de radio-télé, humoriste, producteur de films et télévision, né en 1966. Lors de la présentation de son spectacle \"Arthur à la Gaité\", FNAC Montparnasse, le 11 février 2010.",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Gala",
+      "titre": "À 60 ans, Arthur reconnaît avoir recours à une prothèse auditive : “J’entends désormais tout ce qu’il se dit”",
+      "url": "https://www.gala.fr/l_actu/news_de_stars/a-60-ans-arthur-reconnait-avoir-recours-a-une-prothese-auditive-j-entends-desormais-tout-ce-qu-il-se-dit-20261229"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
