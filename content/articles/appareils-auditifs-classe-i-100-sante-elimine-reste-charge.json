@@ -1,0 +1,32 @@
+{
+  "slug": "appareils-auditifs-classe-i-100-sante-elimine-reste-charge",
+  "titre": "Appareils auditifs classe I : le 100 % Santé élimine le reste à charge",
+  "chapeau": "Le dispositif 100 % Santé permet aux adultes de 20 ans et plus d’obtenir un appareil auditif de classe I sans avancer les frais. Le prix est plafonné à 950 € par oreille et le remboursement est intégral dès la prescription d’un ORL.",
+  "corps": "## Un dispositif qui rend l’appareil auditif accessible\nDepuis l’instauration du 100 % Santé, les aides auditives de classe I sont proposées à un prix maximal de 950 € par oreille pour les adultes. Le coût est couvert en totalité pour les assurés disposant d’une complémentaire santé responsable ou de la Complémentaire santé solidaire, à condition de présenter une ordonnance d’un oto‑rhumatologue (ORL). Cette mesure, pourtant en place depuis plusieurs années, reste encore peu connue du grand public.\n\n## Un besoin largement sous‑traité\nAlain Chekroun, audioprothésiste chez Audika, rappelle que « Mieux vaut un appareillage de classe I bien adapté que rien du tout ». Il estime qu’une partie importante des personnes souffrant de perte auditive ne sont toujours pas équipées, faute d’information ou de procrastination. Le dispositif 100 % Santé vise à lever cet obstacle financier, mais son succès dépend également de la diffusion de l’information auprès des patients.\n\n## L’accompagnement, facteur clé du succès\nLes spécialistes soulignent que la simple remise d’un appareil ne suffit pas à rétablir le confort auditif. « C'est vraiment un travail d'accompagnement, d'explication, de pédagogie », précise Chekroun. L’audioprothésiste suit le patient à travers plusieurs étapes : prise d’empreinte, réglages personnalisés, suivi post‑mise en service et période d’adaptation. Ces étapes sont comparées à l’ajustement d’une paire de lunettes, avec des rendez‑vous de contrôle pour optimiser la performance de l’appareil.\n\n## Que faire en pratique ?\nToute personne suspectant une perte auditive doit consulter son médecin traitant ou directement un ORL, qui pourra délivrer l’ordonnance nécessaire. L’audioprothésiste, expert de l’audition, évaluera le degré de perte et proposera le modèle de classe I le plus adapté, en veillant à respecter les critères de qualité fixés par la réglementation. Le remboursement intégral s’applique dès que les conditions du dispositif sont réunies, offrant ainsi une prise en charge totale du prix plafonné.",
+  "mots_cles": [
+    "appareil auditif",
+    "100% Santé",
+    "remboursement",
+    "classe I",
+    "audioprothésiste"
+  ],
+  "rubrique": "soins",
+  "publie_le": "2026-12-31T14:56:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Rue_Patenotre_%C3%A0_Rambouillet_le_28_mai_2017_-_08.jpg/1280px-Rue_Patenotre_%C3%A0_Rambouillet_le_28_mai_2017_-_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Lionel Allorge",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rue_Patenotre_%C3%A0_Rambouillet_le_28_mai_2017_-_08.jpg",
+    "legende": "Raymond Patenôtre street in Rambouillet , France .",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Le Dauphiné Libéré",
+      "titre": "Santé. Appareils auditifs : le prix n'est plus un frein",
+      "url": "https://www.ledauphine.com/paroles-de-partenaires/2026/12/30/appareils-auditifs-le-prix-n-est-plus-un-frein"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
