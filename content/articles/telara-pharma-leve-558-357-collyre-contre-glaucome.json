@@ -1,0 +1,33 @@
+{
+  "slug": "telara-pharma-leve-558-357-collyre-contre-glaucome",
+  "titre": "Telara Pharma lève 558 357 € pour un collyre contre le glaucome",
+  "chapeau": "La biotech barcelonaise Telara Pharma a réuni plus de 558 000 euros auprès de 51 investisseurs pour financer le développement d’un collyre à base de cilastatine. Le projet vise à protéger les cellules nerveuses de la rétine, première étape avant un premier essai clinique chez l’homme.",
+  "corps": "## Financement de 558 357 € pour un collyre expérimental\nTelara Pharma, installée au Parc scientifique de Barcelone, a levé 558 357 euros grâce à la participation de 51 investisseurs via la plateforme Startupxplore. Le réseau d’investisseurs privés Esade BAN a servi de référence pour attirer les financeurs. La société, dirigée par Teresa Tarragó, collabore avec l’Institut de recherche en santé Gregorio Marañón dans le cadre de ce projet.\n\n## Un collyre à base de cilastatine pour le glaucome\nLe glaucome, maladie qui endommage progressivement le nerf optique reliant l’œil au cerveau, conduit à une perte de vision irréversible. Telara Pharma développe un collyre contenant de la cilastatine, molécule étudiée pour ses propriétés neuroprotectrices. L’objectif déclaré est de protéger directement les cellules nerveuses de la rétine afin de ralentir ou d’arrêter la détérioration visuelle.\n\n## Vers le premier essai clinique chez l’homme\nÀ ce stade, le collyre n’a encore été testé sur aucun patient ; son efficacité et sa sécurité restent donc à démontrer. La prochaine étape annoncée est la constitution d’un dossier réglementaire en vue d’un premier essai clinique humain. Les autorités n’ont pas encore validé le produit, et aucune modification du traitement habituel des patients glaucomateux n’est recommandée tant que les données cliniques font défaut. Le texte précise que les investissements dans ce type de société non cotée comportent des risques de perte de capital et d’illiquidité.\n\nLes patients suivis pour un glaucome doivent donc poursuivre le suivi avec leur ophtalmologiste et ne pas modifier leur traitement actuel en attendant les résultats des éventuels essais cliniques.",
+  "mots_cles": [
+    "glaucome",
+    "collyre",
+    "cilastatine",
+    "investissement",
+    "essai clinique"
+  ],
+  "rubrique": "maladies-yeux",
+  "publie_le": "2026-12-31T17:26:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Handbook_of_Ophthalmology_-_Fig_1.png/1280px-Handbook_of_Ophthalmology_-_Fig_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Author Karl Ernst Theodor Schweigger Translator Porter Farley",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Handbook_of_Ophthalmology_-_Fig_1.png",
+    "legende": "Handbook of Ophthalmology - Fig. 1.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Handbook of Ophthalmology - Fig 1.png"
+  },
+  "sources": [
+    {
+      "media": "leconseilpatrimoine.fr",
+      "titre": "Barcelone : 51 investisseurs financent Telara Pharma et son collyre contre le glaucome",
+      "url": "https://www.leconseilpatrimoine.fr/radar/actualites/telara-pharma-collyre-glaucome/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
