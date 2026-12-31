@@ -1,0 +1,33 @@
+{
+  "slug": "comment-limiter-risques-acouphenes-lors-concerts-reveillon",
+  "titre": "Comment limiter les risques d’acouphènes lors des concerts du réveillon",
+  "chapeau": "Les fêtes de fin d’année entraînent souvent des expositions sonores intenses. L’OMS et les autorités sanitaires donnent des gestes simples pour protéger l’audition.",
+  "corps": "## S’éloigner des enceintes pour réduire l’intensité\nL’intensité du son diminue rapidement avec la distance. Choisir un emplacement éloigné des enceintes ou des amplificateurs permet de rester dans la même ambiance musicale tout en limitant l’exposition aux niveaux dangereux. Cette recommandation s’appuie sur les directives de l’Organisation mondiale de la santé (OMS) qui indique que la distance réduit le risque de dommages auditifs.\n\n## Porter des bouchons adaptés et faire des pauses régulières\nL’OMS conseille de porter une protection auditive correctement ajustée dès l’arrivée sur le site. Les bouchons d’oreille spécialement conçus pour les concerts offrent une atténuation suffisante sans nuire à la perception de la musique. En complément, il est recommandé de prévoir dix minutes de repos dans un environnement calme après chaque heure passée dans un lieu bruyant. Une courte sortie à l’extérieur ou dans une zone calme du lieu permet de diminuer le temps d’exposition cumulé.\n\n## Niveau sonore et surveillance des organisateurs\nLes autorités sanitaires américaines signalent que les concerts et discothèques peuvent atteindre entre 95 et 115 décibels, des valeurs susceptibles d’endommager l’audition. La norme mondiale publiée par l’OMS en 2022 invite les organisateurs à mesurer le niveau sonore, à mettre à disposition des protections auditives et à aménager des zones calmes. Ces mesures complètent les précautions individuelles et s’appliquent également à l’écoute de musique sur smartphone.\n\n## Quand consulter un professionnel\nAprès une soirée bruyante, la survenue de sifflements persistants ou une nouvelle difficulté à suivre une conversation sont des signes d’alerte. Dans ce cas, il est conseillé de consulter un professionnel de santé, tel qu’un ORL ou un audiologiste, pour évaluer l’état de l’audition.",
+  "mots_cles": [
+    "acouphènes",
+    "protection auditive",
+    "concerts",
+    "OMS",
+    "décibels"
+  ],
+  "rubrique": "acouphenes-bruit",
+  "publie_le": "2026-12-31T06:27:17+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/UN-Organisation_Mondiale_de_la_Sante-8c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Scanned and uploaded by Renessaince",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:UN-Organisation_Mondiale_de_la_Sante-8c.jpg",
+    "legende": "Марка ААН « Сусьветная арганізацыя аховы здароўя »",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:UN-Organisation Mondiale de la Sante-8c.jpg"
+  },
+  "sources": [
+    {
+      "media": "beninwebtv",
+      "titre": "Concerts et réveillon : comment protéger ses oreilles du bruit",
+      "url": "https://beninwebtv.bj/concerts-reveillon-proteger-oreilles-bruit/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
