@@ -1,0 +1,33 @@
+{
+  "slug": "signes-precoces-perte-auditive-surveiller-quotidien",
+  "titre": "Signes précoces d’une perte auditive à surveiller au quotidien",
+  "chapeau": "Des situations courantes comme augmenter le volume de la télévision ou demander à répéter peuvent révéler une perte d’audition. L’identification rapide de ces indices facilite le dépistage et la prise en charge.",
+  "corps": "## Le volume de la télévision, premier indice\nLorsque le son du poste de télévision ou de la radio doit être régulièrement remonté, cela peut être le premier signal d’une diminution de l’audition. Selon Alain Chekroun, audioprothésiste expert chez Audika, « Le premier signal, c'est clairement la télévision, ou la radio ». Cette adaptation du volume masque souvent la gêne initiale.\n\n## Difficultés à comprendre dans le bruit\nDes demandes fréquentes de répétition, des conversations qui deviennent laborieuses dans un restaurant ou lors d’un repas de famille, ainsi que la perception d’une articulation moins claire au théâtre sont également des indicateurs. L’audioprothésiste explique que le cerveau compense en s’appuyant sur le contexte, mais cela exige concentration et effort.\n\n## Le rôle de l’entourage\nSouvent, ce sont les proches qui remarquent les changements : le conjoint qui doit répéter, les enfants qui jugent le son trop fort ou les échanges qui se compliquent. L’individu concerné a tendance à attribuer ces difficultés à un problème d’élocution des interlocuteurs plutôt qu’à sa propre audition.\n\n## Pourquoi consulter rapidement\nUn dépistage réalisé dès les premiers signes permet de confirmer une perte auditive et d’envisager les solutions adaptées. Alain Chekroun rappelle que « Bien entendre, c'est important. Ça permet de continuer sa vie sociale ». Un diagnostic précoce facilite la prise en charge, que ce soit par un audioprothésiste ou un ORL, et préserve la qualité de vie.\n\nEn présence de ces signaux – volume de la télévision trop élevé, besoin fréquent de répétition, difficulté à suivre une conversation dans un environnement bruyant – il est recommandé de solliciter un professionnel de l’audition pour un examen complet.",
+  "mots_cles": [
+    "perte auditive",
+    "signes précoces",
+    "audioprothésiste",
+    "dépistage",
+    "qualité de vie"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2026-12-31T10:26:47+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Sonotone_77_hearing_aid_back.jpg/1280px-Sonotone_77_hearing_aid_back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Karitxa",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sonotone_77_hearing_aid_back.jpg",
+    "legende": "Sonotone 77 hearing aid",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Sonotone 77 hearing aid back.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Dauphiné Libéré",
+      "titre": "Santé. Perte auditive : ces signes du quotidien qui doivent alerter",
+      "url": "https://www.ledauphine.com/paroles-de-partenaires/2026/12/30/perte-auditive-ces-signes-du-quotidien-qui-doivent-alerter"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
