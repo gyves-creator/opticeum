@@ -1,0 +1,32 @@
+{
+  "slug": "remboursement-lunettes-50-opticien-miramont-alerte",
+  "titre": "Remboursement des lunettes à 50 % : l'opticien de Miramont alerte",
+  "chapeau": "À compter du 1er janvier 2027, la Sécurité sociale réduit le taux de prise en charge des lunettes de 60 % à 50 %. Cette modification entraîne une surcharge administrative pour les opticiens, selon le professionnel de Miramont-de-Guyenne.",
+  "corps": "## Le nouveau taux de remboursement\nDepuis le 1er janvier 2027, la part de remboursement de l’Assurance maladie obligatoire (AMO) pour les lunettes passe de 60 % à 50 %. La base de remboursement d’une paire complète (monture et deux verres) hors dispositif « 100 % Santé » est de 15 centimes ; la Sécurité sociale verse donc 7,5 centime au lieu de 9 centimes. Le dispositif « 100 % Santé », qui assure un accès sans reste à charge, n’est pas impacté.\n\nCédric Morazzani, opticien à Miramont-de-Guyenne, décrit la mesure comme une « paperasse en plus, avec une surcharge de tracas administratifs ». Pour chaque devis établi en 2026 et livré en janvier 2027, il devra générer un second devis et archiver les deux documents. Il ajoute : « Au final, on passe plus de temps à expliquer ce qu’on fait, qu’à faire ». Le professionnel indique également la nécessité de mettre à jour les logiciels, de préparer un affichage légal et de rédiger une notice d’information à destination de la clientèle.\n\n## Réactions des complémentaires et du gouvernement\nL’Union nationale des organismes complémentaires d’assurance maladie (Unocam) a exprimé un avis défavorable le 9 décembre concernant le projet d’arrêté fixant les taux de participation des assurés sociaux. Le gouvernement a retiré le délai de trois ans, initialement voté par le Sénat, prévu pour le renouvellement des lunettes ; ce point ne figure plus dans le budget de la Sécurité sociale pour 2027, bien qu’il reste modifiable par décret. Les organismes complémentaires prévoient d’augmenter leur contribution pour compenser la baisse du remboursement public.\n\nLes patients devront donc s’attendre à une différence de quelques centimes par paire, tandis que les opticiens devront gérer une charge administrative supplémentaire. En cas de doute sur la prise en charge ou les démarches à suivre, il est recommandé de s’adresser à son opticien ou à son médecin traitant.",
+  "mots_cles": [
+    "remboursement lunettes",
+    "opticien",
+    "Sécurité sociale",
+    "100 % Santé",
+    "Unocam"
+  ],
+  "rubrique": "soins",
+  "publie_le": "2027-01-01T06:56:39+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Miramont-de-Guyenne_-_H%C3%B4tel_de_ville.JPG/1280px-Miramont-de-Guyenne_-_H%C3%B4tel_de_ville.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "MOSSOT",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Miramont-de-Guyenne_-_H%C3%B4tel_de_ville.JPG",
+    "legende": "Miramont-de-Guyenne - Hôtel de ville",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Sud Ouest",
+      "titre": "Miramont-de-Guyenne : un opticien dénonce la « paperasse en plus » liée à la baisse des remboursements de la Sécurité sociale",
+      "url": "https://www.sudouest.fr/lot-et-garonne/miramont-de-guyenne/miramont-de-guyenne-un-opticien-denonce-la-paperasse-en-plus-liee-a-la-baisse-des-remboursements-de-la-securite-sociale-32010182.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
