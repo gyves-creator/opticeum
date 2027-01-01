@@ -1,0 +1,33 @@
+{
+  "slug": "controle-parental-unique-qustodio-regroupe-temps-ecran-enfants",
+  "titre": "Contrôle parental unique : Qustodio regroupe le temps d’écran des enfants",
+  "chapeau": "Les solutions gratuites comme Family Link ou Microsoft Family Safety appliquent la limite de temps à chaque appareil séparément. Qustodio, en revanche, permet de partager une même règle entre tous les écrans de l’enfant.",
+  "corps": "## Des limites fragmentées avec les solutions gratuites\nLes outils gratuits de contrôle parental fonctionnent chacun sur leurs propres plateformes. **Google Family Link** supervise le compte Google de l’enfant sur Android et les Chromebooks, mais la limite quotidienne s’applique à chaque appareil : deux heures sur la tablette et deux heures sur le PC, soit quatre heures au total. De plus, Family Link ne couvre ni les iPhone, iPad, ni les ordinateurs Windows ou Mac.\n\n**Microsoft Family Safety** repose sur le compte Microsoft de l’enfant et impose des limites sur les appareils Windows, Xbox et certaines applications Android. Le réglage reste par appareil, avec un filtrage web limité au navigateur Edge. L’iPhone, quant à lui, dépend du réglage natif **Temps d’écran** d’Apple.\n\nCes solutions imposent donc la gestion de plusieurs comptes et tableaux de bord, ce qui complique la mise en place d’une règle unique.\n\n## Une règle unique grâce à Qustodio\n**Qustodio** propose un contrôle parental disponible sur Windows, Mac, Chromebook, Android, iOS et Kindle. L’application s’installe sur chaque dispositif de l’enfant, mais la gestion se fait depuis un seul espace parent. Tous les appareils rattachés au même profil partagent la même limite : deux heures au total, réparties entre tablette et ordinateur.\n\nLorsque la limite est atteinte, le verrouillage varie selon le support : fermeture de session sur l’ordinateur, écran bloqué sur Android (les appels d’urgence restent possibles) et masquage d’applications sur iPhone. Il est possible de créer un second profil pour attribuer une limite différente à l’ordinateur dédié aux devoirs, ou d’accorder un supplément de temps ponctuel sans modifier la règle principale.\n\nCette approche centralisée simplifie la surveillance du temps d’écran et évite la multiplication des comptes et des tableaux de bord.",
+  "mots_cles": [
+    "contrôle parental",
+    "temps d’écran",
+    "Qustodio",
+    "Family Link",
+    "Microsoft Family Safety"
+  ],
+  "rubrique": "vue-enfants",
+  "publie_le": "2027-01-01T15:56:39+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Child_with_Kabuki_Syndrome_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Ashley Raulerson",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Child_with_Kabuki_Syndrome_06.jpg",
+    "legende": "child with Kabuki Syndrome",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Child with Kabuki Syndrome 06.jpg"
+  },
+  "sources": [
+    {
+      "media": "Android-MT",
+      "titre": "Comment limiter le temps d’écran de votre enfant sur PC et téléphone en même temps",
+      "url": "https://android-mt.ouest-france.fr/tutoriel/comment-limiter-le-temps-decran-de-votre-enfant-sur-pc-et-telephone-en-meme-temps/238349/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
