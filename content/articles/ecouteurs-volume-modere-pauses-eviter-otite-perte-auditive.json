@@ -1,0 +1,33 @@
+{
+  "slug": "ecouteurs-volume-modere-pauses-eviter-otite-perte-auditive",
+  "titre": "Écouteurs : volume modéré, pauses pour éviter otite et perte auditive",
+  "chapeau": "Le Dr Vincent Valinducq rappelle que l’usage fréquent d’écouteurs expose à deux risques majeurs : une otite externe et une altération de l’audition. Il préconise de limiter le son à moitié du maximum et d’intercaler des pauses régulières.",
+  "corps": "## Risque d’otite externe\nL’insertion répétée d’un objet dans le conduit auditif peut irriter la peau sensible du canal. En présence de bactéries, cette irritation favorise le développement d’une otite externe, infection caractérisée par douleur, démangeaisons ou écoulement. Le professionnel souligne que le simple fait de placer des écouteurs pendant de longues périodes suffit à créer le terrain propice à cette infection.\n\n## Altération de l’audition liée au volume\nUn son trop fort, surtout dans un environnement bruyant, pousse l’utilisateur à augmenter le niveau sonore. Une écoute prolongée à volume élevé peut endommager les cellules ciliées de la cochlée, responsables de la conversion du son en signaux nerveux. Cette atteinte, souvent progressive, se traduit par une baisse de la sensibilité auditive et, à terme, par une perte de perception des hautes fréquences.\n\n## Recommandations pratiques\nLe Dr Valinducq conseille de régler le volume à environ 50 % du niveau maximal disponible sur l’appareil. Il suggère également de faire une pause d’environ dix minutes toutes les 45 minutes d’écoute, afin de laisser les cellules auditives récupérer. Dans les lieux où le bruit ambiant est important, il recommande de quitter momentanément la pièce plutôt que d’augmenter le son. En cas de douleur, de sensation de plénitude, d’écoulement ou de baisse soudaine de l’audition, il faut consulter un ORL (oto‑rhinolaryngologiste) ou un audioprothésiste.",
+  "mots_cles": [
+    "écouteurs",
+    "otite externe",
+    "perte auditive",
+    "volume",
+    "pauses"
+  ],
+  "rubrique": "audition",
+  "publie_le": "2027-01-01T11:26:40+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Indonesian_Navy_hearing_test%2C_Jalesveva_Jayamahe%2C_p226.jpg/1280px-Indonesian_Navy_hearing_test%2C_Jalesveva_Jayamahe%2C_p226.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Uncredited (likely Indonesian Navy)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Indonesian_Navy_hearing_test,_Jalesveva_Jayamahe,_p226.jpg",
+    "legende": "Indonesian Navy hearing test",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Indonesian Navy hearing test, Jalesveva Jayamahe, p226.jpg"
+  },
+  "sources": [
+    {
+      "media": "TF1 INFO",
+      "titre": "Audition altérée, bactérie, otite... les recommandations d'un médecin pour protéger ses oreilles lorsqu'on utilise régulièrement des écouteurs",
+      "url": "https://www.tf1info.fr/sante/audition-alteree-bacterie-otite-les-recommandations-d-un-medecin-pour-proteger-ses-oreilles-lorsqu-on-utilise-regulierement-des-ecouteurs-2485206.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
