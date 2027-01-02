@@ -1,0 +1,32 @@
+{
+  "slug": "implant-prima-lecture-partielle-patients-atteints-dmla",
+  "titre": "Implant PRIMA : une lecture partielle pour les patients atteints de DMLA",
+  "chapeau": "Un dispositif photovoltaïque sous‑rétine, nommé PRIMA, offre aux personnes souffrant de dégénérescence maculaire liée à l’âge la capacité de reconnaître des lettres et des formes. Cette technologie compense partiellement la perte de vision centrale tout en conservant la vision périphérique naturelle.",
+  "corps": "## Un dispositif sous‑rétine pour la DMLA\nLe système PRIMA repose sur une puce de très petite taille implantée sous la rétine. Celle‑ci reçoit les images captées par des lunettes munies d’une caméra, les convertit en lumière infrarouge puis en impulsions électriques qui stimulent les cellules rétiniennes encore fonctionnelles. L’objectif n’est pas d’arrêter la progression de la dégénérescence maculaire, mais de remplacer les signaux visuels perdus dans la zone centrale de la rétine, indispensable à la lecture et à la reconnaissance des visages.\n\n## Premiers essais cliniques et capacités retrouvées\nLors des premières études cliniques, des patients ont pu distinguer des formes et identifier des lettres grâce à la vision artificielle générée par l’implant. Ils conservent parallèlement leur vision périphérique naturelle. Des fonctions de grossissement numérique intégrées aux lunettes facilitent la perception de certains détails. La perception reste toutefois limitée, nécessite un apprentissage et l’usage d’équipements spécifiques.\n\nLes chercheurs poursuivent l’évaluation de la sécurité du dispositif, de sa durabilité et des bénéfices réels dans la vie quotidienne. Bien que la vision naturelle complète ne soit pas restaurée, la capacité à lire un texte ou à identifier des objets peut améliorer l’autonomie des personnes atteintes de DMLA avancée. Le dispositif illustre le rapprochement croissant entre médecine, électronique et neurosciences dans le champ des prothèses rétiniennes.",
+  "mots_cles": [
+    "DMLA",
+    "implant rétinien",
+    "PRIMA",
+    "lecture",
+    "vision artificielle"
+  ],
+  "rubrique": "maladies-yeux",
+  "publie_le": "2027-01-02T06:26:36+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/A_scene_as_it_might_be_viewed_by_a_person_with_age-related_macular_degeneration_EDS05.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Auteur inconnu",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:A_scene_as_it_might_be_viewed_by_a_person_with_age-related_macular_degeneration_EDS05.JPG",
+    "legende": "A scene as it might be viewed by a person with age-related macular degeneration. Description: A scene as it might be viewed by a person with age-related macular degeneration. Credit: National Eye Inst",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Entrevue",
+      "titre": "Cécité : un implant électronique permet à des patients atteints de dégénérescence maculaire de retrouver une capacité de lecture",
+      "url": "https://entrevue.fr/sante/cecite-un-implant-electronique-permet-a-des-patients-atteints/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
