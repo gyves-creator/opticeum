@@ -1,0 +1,33 @@
+{
+  "slug": "aiims-propose-chirurgie-glaucome-95-moins-chere-grace-canule-iv",
+  "titre": "AIIMS propose une chirurgie du glaucome à 95 % moins chère grâce à une canule IV",
+  "chapeau": "À New Delhi, l'All India Institute of Medical Sciences (AIIMS) a mis au point une variante économique de la chirurgie du glaucome, utilisant une simple canule intraveineuse. Cette technique pourrait réduire le coût de l'intervention de près de 95 %, le ramenant à 2 000–3 000 ₹.",
+  "corps": "## Une canule IV remplace le dispositif de drainage spécialisé\nL’équipe du Dr Viney Gupta du Dr Rajendra Prasad Centre for Ophthalmic Sciences a adapté la chirurgie conventionnelle du glaucome en y insérant un court segment d’une canule intraveineuse (IV) de calibre 26 gauge, en téflon, sous la sclérotique. Cette canule crée un nouveau canal de sortie pour l’humeur aqueuse – le liquide qui remplit l’œil – permettant de diminuer la pression intraoculaire (PIO), facteur principal du glaucome. Le dispositif de drainage habituel, importé et coûteux, est remplacé par cet élément ordinaire, ce qui fait chuter le prix de l’intervention, estimé à 50 000–55 000 ₹, à environ 2 000–3 000 ₹.\n\n## Premiers résultats d’une étude pilote de 12 mois\nDans une étude prospective publiée dans la revue *Eye*, 43 yeux de patients atteints de glaucome réfractaire ont été recrutés, mais seules les données de suivi complet à 12 mois pour 30 yeux ont été analysées. Le succès chirurgical, défini par le maintien d’une PIO cible, a été observé dans 29 cas. Treize patients ont pu se passer de traitement médicamenteux après l’opération, tandis que seize ont continué à en prendre. Les participants présentaient une maladie avancée et avaient en moyenne plus de deux interventions antérieures. Le centre RP de l’AIIMS traite chaque année entre 300 et 400 patients nécessitant ce type de chirurgie, ce qui montre le potentiel d’impact de la méthode.\n\n## Un besoin important en Inde\nLe glaucome toucherait environ 11,2 millions de personnes de 40 ans et plus en Inde, selon le *Journal of Glaucoma*. Le coût élevé des implants de drainage limite l’accès à la prise en charge, surtout dans les zones où les ressources sont faibles. En proposant une alternative à faible coût, la technique pourrait élargir l’accès à une prise en charge efficace pour des milliers de patients.\n\nCette approche reste à l’état d’essai clinique et est décrite dans la littérature scientifique. Les patients présentant un glaucome réfractaire et intéressés par cette option peuvent se rapprocher du Dr Viney Gupta ou d’un ophtalmologiste spécialisé pour une évaluation adaptée.",
+  "mots_cles": [
+    "glaucome",
+    "chirurgie",
+    "coût",
+    "AIIMS",
+    "Inde"
+  ],
+  "rubrique": "international",
+  "publie_le": "2027-01-02T11:26:36+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Fundus_examination_2.jpg/1280px-Fundus_examination_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ajeeshkumar4u",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fundus_examination_2.jpg",
+    "legende": "Fundus examination using Remidio non mydriatic fundus camera",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Fundus examination 2.jpg"
+  },
+  "sources": [
+    {
+      "media": "The Hindu BusinessLine",
+      "titre": "AIIMS develops low-cost glaucoma surgery using IV cannula; cost may fall by up to 95%",
+      "url": "https://www.thehindubusinessline.com/news/science/aiims-develops-low-cost-glaucoma-surgery-using-iv-cannula-cost-may-fall-by-up-to-95/article71883278.ece"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
